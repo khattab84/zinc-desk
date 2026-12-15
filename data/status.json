@@ -1,0 +1,32 @@
+{
+ "sources": {
+  "westmetall": {
+   "name": "Westmetall (LME)",
+   "url": "https://www.westmetall.com/en/markdaten.php",
+   "ok": true,
+   "err": "",
+   "updated": "2026-12-11"
+  },
+  "news_en": {
+   "name": "Google News (EN)",
+   "url": "https://news.google.com/search?q=zinc%20price",
+   "ok": true,
+   "err": "",
+   "updated": "2026-12-01"
+  },
+  "news_ar": {
+   "name": "Google News (AR)",
+   "url": "https://news.google.com/search?q=%D8%A7%D9%84%D8%B2%D9%86%D9%83&hl=ar",
+   "ok": true,
+   "err": "",
+   "updated": "2026-12-01"
+  },
+  "ilzsg": {
+   "name": "ILZSG",
+   "url": "https://www.ilzsg.org/",
+   "ok": true,
+   "err": "",
+   "updated": "2026-10-19"
+  }
+ }
+}

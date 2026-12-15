@@ -1,0 +1,99 @@
+{
+ "asof": "2026-10-19",
+ "source": "ILZSG Oct 2026 (via INN / Reuters)",
+ "rows": [
+  {
+   "k": "usage",
+   "y26": 14.02,
+   "g26": 1.4,
+   "y27": 14.19,
+   "g27": 1.2
+  },
+  {
+   "k": "refined",
+   "y26": 13.93,
+   "g26": 0.9,
+   "y27": 14.21,
+   "g27": 2.0
+  },
+  {
+   "k": "mine",
+   "y26": 12.4,
+   "g26": -2.6,
+   "y27": 12.78,
+   "g27": 3.0
+  }
+ ],
+ "balance": {
+  "y26": -88,
+  "y27": 25
+ },
+ "forecasts": [
+  {
+   "who": "JPMorgan",
+   "v": "3,400 $/t"
+  },
+  {
+   "who": "S&P Global",
+   "v": "3,460 $/t"
+  },
+  {
+   "who": "Analyst poll",
+   "v": "3,487 $/t"
+  },
+  {
+   "who": "Fastmarkets",
+   "v": "−57 kt",
+   "en": "2027 balance",
+   "ar": "ميزان 2027"
+  },
+  {
+   "who": "SMM",
+   "v": "↑",
+   "en": "wider 2027 surplus",
+   "ar": "فائض أوسع 2027"
+  }
+ ],
+ "drivers": [
+  {
+   "en": "Spot treatment charges are negative: -155 to -195 $/t cif China",
+   "ar": "رسوم المعالجة الفورية سالبة: ‎-155 إلى -195 دولاراً/طن (cif الصين)",
+   "src": "Fastmarkets, 27 Nov",
+   "u": "https://www.fastmarkets.com/insights/five-takeaways-from-the-2026-antaike-zinc-and-lead-conference/",
+   "d": "2026-12-01"
+  },
+  {
+   "en": "Nyrstar stopped zinc output at Budel (Netherlands) on 30 Nov",
+   "ar": "نيرستار أوقفت إنتاج الزنك في مصهر Budel بهولندا في 30 نوفمبر",
+   "src": "Nyrstar / Fastmarkets",
+   "u": "https://www.nyrstar.com/resource-center/press-releases/nyrstar-budel-to-stop-zinc-production",
+   "d": "2026-11-26"
+  },
+  {
+   "en": "China refined exports 165,814 t in Jan–Oct, +587% y/y",
+   "ar": "صادرات الصين من المكرر 165,814 طناً في يناير–أكتوبر (+587%)",
+   "src": "Chinese customs via Fastmarkets",
+   "u": "https://www.fastmarkets.com/insights/five-takeaways-from-the-2026-antaike-zinc-and-lead-conference/",
+   "d": "2026-12-01"
+  },
+  {
+   "en": "Gamsberg capacity doubled to 500 kt/y; Kipushi up to 290 kt in 2026",
+   "ar": "طاقة Gamsberg تضاعفت إلى 500 ألف طن؛ Kipushi حتى 290 ألف طن في 2026",
+   "src": "Vedanta; Ecofin",
+   "u": "https://finance.yahoo.com/markets/commodities/articles/vedanta-ltd-doubles-zinc-capacity-171900174.html",
+   "d": "2026-10-19"
+  },
+  {
+   "en": "China zinc demand growth slows to 0.3% in 2027 (1.8% in 2026)",
+   "ar": "نمو الطلب الصيني يتباطأ إلى 0.3% في 2027 (1.8% في 2026)",
+   "src": "ILZSG via INN",
+   "u": "https://investingnews.com/daily/resource-investing/base-metals-investing/zinc-investing/zinc-forecast/",
+   "d": "2026-11-26"
+  }
+ ],
+ "fsrc": {
+  "name": "INN / Reuters",
+  "url": "https://investingnews.com/daily/resource-investing/base-metals-investing/zinc-investing/zinc-forecast/",
+  "d": "2026-11-26"
+ }
+}
