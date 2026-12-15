@@ -1,2 +1,32 @@
-{"unit":"USD/t","source":"LME official via Westmetall; seed values from BigMint/Westmetall","history":[
-{"d":"2026-11-27","cash":3677},{"d":"2026-12-03","cash":3525.5},{"d":"2026-12-04","cash":3538,"m3":3541.5,"stock":142100},{"d":"2026-12-11","cash":3495,"m3":3470,"stock":147575}]}
+{
+ "unit": "USD/t",
+ "source": "LME official via Westmetall; seed values from BigMint/Westmetall",
+ "history": [
+  {
+   "d": "2026-11-27",
+   "cash": 3677
+  },
+  {
+   "d": "2026-12-03",
+   "cash": 3525.5
+  },
+  {
+   "d": "2026-12-04",
+   "cash": 3538,
+   "m3": 3541.5,
+   "stock": 142100
+  },
+  {
+   "d": "2026-12-11",
+   "cash": 3495,
+   "m3": 3470,
+   "stock": 147575
+  },
+  {
+   "d": "2026-12-14",
+   "cash": 3421.5,
+   "m3": 3413.0,
+   "stock": 147500.0
+  }
+ ]
+}

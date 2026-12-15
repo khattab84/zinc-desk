@@ -1,5 +1,485 @@
-{"updated":"seed","items":[
-{"t":"Five takeaways from the 2026 Antaike zinc and lead conference","u":"https://www.fastmarkets.com/insights/five-takeaways-from-the-2026-antaike-zinc-and-lead-conference/","s":"Fastmarkets","d":"2026-12-01","l":"en","c":"supply"},
-{"t":"LME zinc prices weaken as inventories rise; smelter margins remain under pressure","u":"https://www.bigmint.co/insights/detail/lme-zinc-prices-weaken-as-inventories-rise-smelter-margins-remain-under-pressure-817550","s":"BigMint","d":"2026-12-11","l":"en","c":"price"},
-{"t":"Zinc Price Forecast: Top Trends for Zinc in 2027","u":"https://investingnews.com/daily/resource-investing/base-metals-investing/zinc-investing/zinc-forecast/","s":"Investing News Network","d":"2026-11-26","l":"en","c":"supply"},
-{"t":"Vedanta doubles zinc capacity in South Africa with US$600 Mn investment","u":"https://finance.yahoo.com/markets/commodities/articles/vedanta-ltd-doubles-zinc-capacity-171900174.html","s":"Business Wire","d":"2026-10-19","l":"en","c":"africa"}]}
+{
+ "updated": "2026-12-15 09:18 UTC",
+ "items": [
+  {
+   "t": "Metals fell across nearly the board, with LME copper and tin, SHFE copper, and NYMEX silver dropping notably, while LME aluminum and zinc, along with SHFE lead, zinc, and tin, led the declines [Overnight Market].",
+   "u": "https://news.google.com/rss/articles/CBMijANBVV95cUxNS1lQcXRmdjlfTU5wZEF1N0Uzd3hpY3FzM1RtUjhKMTVUa0NJNU9kYWJlNEFhakNHdEpUZGttZVhtTldJeklOV3dqcWg2WkhpZUFRZjVxOTJUWlhiWGs2bXg1LWZQNEZ4UnFUd0lFdmwtMVF5NlRBZGpVR0FTc3IyM1RJb3dmY3FLVERCbUlBTmxkdDVrUC01aGN0NVp2aVpzalBBcmxOU2pGYzJYOWNKeHV0ZzNRYzZqUkZNblpCaEpER2ZHakFOclhDbVNCQlV6NTdCaFZ1YUtYRDY0eFRYZjBCQm01VWc2WjVnRXVsY0lraVBlRlFtdmpPcDFNZnZkemU3a2JDMk16cHJiQmJxeGpWWDltdmZMSzRjQ29yMm9OUlozMFRlTmpvVHYyNVU4anBnSnVxRmIweWtKc0Z2dFF1UFY5QzM3cDhLUHhiWGZONS1mREljRkQ3QW1uMG9HN0dVdG1sMmFMSjc3ODlRblRqbWRfamtTTXQ2Z3ZGM3p0Zi1HLU5VZWF1Q0g?oc=5",
+   "s": "Shanghai Metals Market",
+   "d": "2026-12-15",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Op-Ed: Aluminum market has sleepwalked into current LME crisis",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnVnbzJMa29aenJFTmlGSjZpOW1UcWN6aWVBX0lMRXNoRjhxa2N1TTBlZVN3ZDJ3WTR1Zm9PU29kQ0JiQmw5YUxPSTUxUHpYNlJkTzdYdWpMRGJ3M2hfNUFtSG5hcTUtVHBFUFV4SWJvOWRCd01qUDRlNWRJa0E5cUk4TW9BMW9oN216SmIwQnhUNkU?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-15",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk9OeFFObDZxMEt0a2hMSjMzbE1xOHlyRGo5WElZM3dZbng1SzhhOGhlRXpjSGVpMUpqMWdyYzNmeElVUXNsajNBaC1vbEtfTnFYVVdBSTQtOThTeDRRRFR5M0NENUFXTzQwa1lvVTlTRHFfUXFmVTFhWC1EZ3hpeWMwN3ZFZXc5QkdDNlNBUUsyYlBLMzJPWFo0VVFIbHI2NzVmM3hmaXNnUQ?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-15",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Copper prices extend losses amid AI investment concerns",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DQ3pjWlBrZGJRS0VsV0R3TG1ZN2dLQlJpazZOVWJoMDBOQVYtSlVhN2g3QTUtdWlSUGhUQW1kZUVPNW9fWUpMZWJ4Z0FRR0lfMFdqemxldw?oc=5",
+   "s": "AzerNews",
+   "d": "2026-12-15",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "SHFE and LME weaken in tandem, SHFE lead 2701 contract closes down 1.23% [SMM Lead Morning Update]",
+   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNR21xTklOUzVVVGxVbUxrNjBHelB6dXdMZTh6cWpFSHJXQ2w1ZmFtNnhJWkVCc1kwWjRRYU9kSUsxZ3JUQnU3dzRJU1NyMXhBVzJscGtSRllTMmhJSlB5RkM1b0h6VWhNcE04SC1SdVBEeHQzWGtXM2g2UlQ3Y1FFR2JURmJFSXBUd1dQby1pRjB0RnRGNVgxYndNM0p1RC1aYjEwM2sxRXcwZzlQR2dLeWxCRU5QM2laNy1ad0o5aEFPck0wb1p6VDdNRGllV1Z1ME9kS01sOWxsWlVoRWtPVGtIaHN6ZlFxYlFENHJTWk9hWFdlV1hrb0VXRWY?oc=5",
+   "s": "Shanghai Metals Market",
+   "d": "2026-12-15",
+   "l": "en",
+   "c": "china"
+  },
+  {
+   "t": "Lead dust fears derail Australia’s biggest silver project",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ1J0ZXdBNThEME1PSUJGTk11dUI0Nk03SGJvUDJwc2FqTkIzQUVpTnJqQnZWYmtmdmQyZEkzd1VzWXVQTkpBc01BSGNIYmVzWjNmWWJ4RnRFVGxOX3RIYl9FZTZzb3VsMVFvZ3dka1BZYlVhbWI1dC1iRW9wQklXUXZBbkJuMWc?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-15",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "LME official prices",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmTVNVWmg3VFJZUThudURxRzBOWFF3Zk1jVnp5ekM4akFCTlpuTTBaTEtwZzFXaGhrMmZUTWUwLWVjODB2NVdkM2stMTJqZTYwbkE5ajYyVVNUR1g0X0tUNTZvOEJ2OW9DeXNF0gFWQVVfeXFMT1lYSXczYjU5N3NJRDBrRVVIRHpJMkpHTjNmekFPdVltZEZkS1F0MDd3R3lFbkl5ZVB1UVpCbEFPTEEwTmNWMHdOVmtyVFRoY1VYZjBJcmc?oc=5",
+   "s": "Business Recorder",
+   "d": "2026-12-15",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Santacruz lifts Bolivian reserve tonnage by 65%",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hSklsUl9UWlRvdDd3d2NXU1JEOUlKb0MtVjBnXzRpZGZBdi0yYndkQjk3M1lFUHNRLXY1U0lCOUFwRFBFcGJ3clI1UHVDTktlRFpKOW1YWmkwU1p2dmxGNUV2cjJUMUtKNWtBRGdhMlowWHh2cXdoQ2h3?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-15",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJLam92STJUUHgtUDQtellNZktGNDQ5Yk9NUW1aTGZxM25RSm4wM1JrT3JDenhUS3pZRGh0dTV2TTM5dlQxTVBDMXUxMjFLekp5VHNCWjNtVl9pNmRPdGVxQ21pejJpQ2ZBYnl1RU5EOWlUQVk0MUtfakF2Q29CX1IwWC1weGgyVlB2bmFEbGhZUFRpQUcyajYtQlZHVVZPOFlqbGN2clY3SFlaS1VhSw?oc=5",
+   "s": "ChemAnalyst",
+   "d": "2026-12-14",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "LME aluminum inventory shrinks in November",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEFiMVRQYlNEdExQUzNFUEpUeXZsNEJsSGREcDZfRGx5QWdmZlRNcHlQUE1uU0JmTVN2d2hRSjdvUWcxaWhBNjhSc09iWUxhRU9TS0d6d3FlLU5Bb2h0azZhWVVwYjRINjRueGhDS0k2cWpiMXRqak9zQWpKUzc2NE15eVlGY2hTNEhNMEYwUXhMenBPc3dsMm5saHdXWHYxaE12RGRWWUd2OWJVUS1R?oc=5",
+   "s": "Construction & Demolition Recycling",
+   "d": "2026-12-14",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Chinese copper smelters propose trimming output by 10%, SMM says",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTTVERHJoWnJFNENQLWFfS2o2b2pOTU83Y2MzdUYzd2NsTHFZNERZSkpEMlJpREl0eGdaenFvbHp5VUotZnRxbHAwdnl4Uno1TFI3OE9oZzJQbnNaWjcxWTJELVFRYkNrSUpkekZqVGpLUV92WDQ4cXJaaVNvR3d5T25ORlRkaTZwZUVydVU0REhNSGJE?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-14",
+   "l": "en",
+   "c": "china"
+  },
+  {
+   "t": "Chinese Copper Smelters Propose 10% Output Cut as Treatment Charges Stay Negative - News and Statistics",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmFrSXJMWllzdDVuOEpIV2FobUREbVF3M0dnazRlT1VsOElRaFphNkpMOUJ2cmR6TFY3Q1FNVGhCMTdQSkRpTUJNNEhydkJkc3NiTzBLTVg3Sm1US2VTZmVOVXZyY0NPenFVV25pM1Q3UGNoNDktb1lWNWhucEdrQ3VnRy1TR0szRmk5ci1fbHA0ZFpST2pyamNLbXJXdHNRRk5vei03MWtTUlU?oc=5",
+   "s": "IndexBox",
+   "d": "2026-12-14",
+   "l": "en",
+   "c": "china"
+  },
+  {
+   "t": "Base Metal Mining Market in Mexico: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMFBOTXlkWnk5U1BWTkJ5QUF2WWU5bzU5TExWVVBiUDRkSHBQOWxudkRmMld2ZTYtVDFUUDJENVAtR0lCNmIyVldUVGx2Z3R0UFdrR3h0WjJWYmJ3RXZCQldlSGNZT3ZBQVBISHBJV1Q5dmN0X1hYdGVaQzYwMDlpT0RIRjJQNUJSSmxMRWxpSkRyaUlBUjVvV05tcWpmSjl1VWo4bjJlcVU?oc=5",
+   "s": "IndexBox",
+   "d": "2026-12-14",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Sibanye-Stillwater exits Century",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMVV2Nlgtclo1TEdjWWVjSFVuYnpqZHVjcmtNajM1djh1OGwyMVVLVS1idHp2TXBIcmFybFRHNE5nSTJLTm1TQ0JZNTFuQmNmaVhQOUVLaTVpRVZiQUxNLUduVVlwaUlYRkFlWWRKRnJIZWZJRmhvdjlGRElVaDc1U3BR?oc=5",
+   "s": "African Mining Online",
+   "d": "2026-12-14",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "[SMM Chromium Flash] South Africa’s Chromium Production Rises 15.8% in January–October 2026",
+   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdEhRMWFmaUtjc3RoanlPd1ozRkM4SXBWTjUwWjBVdW9jMkZBWlJXNXhYRTF3ekNma3dmbDg1ZVlqSlNsX0lTWGFHalhxdWp2T2h4bUUxd0F4SEpKODJ4NmFjT3daeTlzTVhXMmwxTFFHdWwtMVFMa0haay1JU1ZwTzdUOVd2UnplSXlPemhpZ2dkOE1GcWRsSlNnZHExSnNLTm9oMElNTjJZWWh0VUhXdGJOdFlzMGVhUE04aXUyMzlhZUIyYVVHMThOVDZjYkROVGhhV2hlLUg1VElKQ3NiaTUwNTlrejZlUFE3QVA5RjFGVlhiSVduYVlkbGVmZw?oc=5",
+   "s": "Shanghai Metals Market",
+   "d": "2026-12-14",
+   "l": "en",
+   "c": "africa"
+  },
+  {
+   "t": "Orion Minerals appoints corporate, project finance exec to its board",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFlfM2VST0pvVTBNc0dBUFJlalhjSlZzRzFvWFo2dnh6c0JwOUlacFZIX2RQZWxuSENjNm1aR1FQMG5ldzQ5bFdUQnRkQ0NBVnBRdi1HRzlqSVZrWU05d1V3WW5JSFpNbHB6bWFSb04wUHJoX241aGZ2VmpMR3lqWTVlRlFDdTdzODE2Rk1KLWhVdmdJdVg0bXdaLTA4a1pteUxUN3lHdloydnExYnJKdDZ1bVlrQQ?oc=5",
+   "s": "Mining Weekly",
+   "d": "2026-12-14",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "Ghana's president signs mining deal on visit to Burkina Faso",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcV8yZkFVTndwS3YtLXhqQ0llVTBYVm1NN0E5MHlZMEFSc0RZcmNrRF9OajRhblZzZ2FxN1N2eWFjM2Z0MUROMUpGcEEyVkZQdXJxZEpmVWluSVoyei0xYnVobERraG1CTTUzbkx4ZHZXdHlJS2JURUJPdHEwWHJUUFF0aThYZ2hkcnlOQ3VRSmRMWjN5UFNDY2ZESWl6N2xzQkd1ampVTlFMRm8wVk1HU3B3Zw?oc=5",
+   "s": "Mining Magazine",
+   "d": "2026-12-14",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "هل ترتفع أسعار الحديد بعد زيادة الغاز للمصانع؟.. غرفة الصناعات المعدنية توضح",
+   "u": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQVXlJM1gyYzRmZEJLdHUycnFnajctR2FGV1B3NDBwUnU3UHNzbkNTcjczS1hQU1ZxSmVQaFhuWGdNYS1NUU8tMmpOcFA4eEd6Tm5abTJfXzFQbGhRdFdkTElUUkhJcVU4NVFGal9MdVpiYjBtT2RCZHZjdUNqOUJXczVzS2JhU28zOHpKUVB2NDFQRHNZUGdFSnpDbkl5VG95ZnljQ0NWaHBteTk5UkdlX3JXelAtLWctcWFyZUFiUjE1bUNYOGUxN1pCVld2NFBZQndZbHdkRW1MLVhzbmNfWGhBV19lWE8wMU9TbUJ1UkhjdkUtX0Zia3NnM3diQmZVMmJZYnBYM3BqSC1iNThUZEpGalo2SlBNQ1pYcXBFcmsxb3hPM1pIeWxXeEtBZGhQREV2Uy1SRVppVWdqQ3RRcklxTFdoMmRpZWJYbncxZTVPUVktMmhZNUdmTEtWZURMN3VIeUY1aTJfaC02ZHNSWlFudHVVNFFyWTVFdjJoeU9PUDMyZWNFaUs3eDNSbVp2YkdZYU5BX1VPMkpiNlg5d0hZbDRmQ0stODlWZkQydGVYUGVoemotSWFMQTVtdw?oc=5",
+   "s": "www.misrelgdeda.com",
+   "d": "2026-12-14",
+   "l": "ar",
+   "c": "price"
+  },
+  {
+   "t": "تراجع أسعار النحاس العالمية مع توقعات تحسن الإمدادات الصينية وارتفاع المخزونات",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NdGVISG9LREgxMmhJZ1g0MHhLYnBmelFMQ0w3bmx2M083d3JBa3BIVkMyRnJrWG02U2RNZmRoUk16eF9KaXdGSE5lMHhjQXZsSWdn?oc=5",
+   "s": "شبكة تواصل الإخبارية",
+   "d": "2026-12-14",
+   "l": "ar",
+   "c": "price"
+  },
+  {
+   "t": "تراجع أسعار النحاس مع تجدد مخاوف شح الإمدادات",
+   "u": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOeVJlTDYtSEJ3SGphNV9GbXZkM2xUU1p4c3ZYMktNSFJJRUxXNmdfd21Fb2VwZldOVjhucWtWZXBNbEh4VzBlTE9uMHB2N3lGTVh2MVdVaGJKN0dqd3E1N2FBQjhjeUhPb2ZWMU5URzhZSDNLeHNMUzdtZVVReVhlUW1rZEFwWVZ3NnBhV1NSY01uN1F3NFpoeXRBWjZpLTF5eGY0RlA2VUVRcy1WZ29ud0UzUnZmQ1FZNzdVaVFfNkVrLTFLcjc0NE9Sd200eWs1dkQ1YVpOeW85WXA4WWp1Q3FTb3FHT2dFeXNtLURINjFSMlc1S3lHaERTUEVFU0dndmJ1cllVcm9qMkhqZ1pzWVJNU3hJUHFjNG54NHhDbEZSVHBPdUR2a18zaW93bUt6STRXeEZsUVlTcExTRjdnaE1hV2ZBWkZjdkZaMUtqNUFtZw?oc=5",
+   "s": "الدليل المصري",
+   "d": "2026-12-14",
+   "l": "ar",
+   "c": "price"
+  },
+  {
+   "t": "Metals broadly fell, with SHFE aluminum, SHFE copper, lead, LME tin, and cast aluminum leading the declines, while crude oil and SHFE silver posted heavy weekly losses [Overnight Market]",
+   "u": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQaUlldW1BemFMNFpQWmVyRGM3aW5HaUp6V0pZU2xxS0ZwV3c0NnMzSm5zTkVzNjB3RUtyQVVadGRUekNDLVRpOHU1UUEwYWhKOVhZZzdneFBuaVhETUpfcUJiQUR6bk9rdHJaMHIyYWVoQTBtR2NPc0FYX0MxYUt0dFdwX0ZHSndPd1prY1c3Zy1rMmNYbVphcU53UEw2V1l2em9VNWJvblRVTnNIZWtEckNlZWx2dmV4R0ZmUjVRV2R4eVpKWlFPaDlyNndHY215djRzZ2VZQmxyYmhpYzdfWnZiQ0paMmRCOGROSU9URzNmUzNBUXVkMVNGQ2VLT1N1cklGcjNvWTBtbjZySnd2WlQxd3FiYWZOVnc1Unc5amVXejlUTjZiYTZCb3YyX3NNMy1mZ1M3aDBsQ1JuM09NZThaZzg0TU9yb2pMaDVlWUx6QmR2VGFLWkdvYUlmbTlMNFRTOUFXUE9ZUWhqbnc?oc=5",
+   "s": "Shanghai Metals Market",
+   "d": "2026-12-13",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Vedanta Q2FY27 Results: PAT jumps 151% to record ₹6,202 crore, EBITDA margin at 60%",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc2J3TE9rTlVOZ3pqZFZCN0p3ZHRiajlmblRCb3ZYY0J4aktRVWtSSy14cUhhTVh0Y1Q5ZFM3Uk84aUwyR0R0OFZnRElNNVRXUTBsc2EtZWFYTl9GVHlicFZxd0plSi1tWFdMSTNmWXhxd2V3bm1mY3FIQzNwU29kM2UxOTRmWTdfS0FWemY5Q1VWbHEtLUZ2eDFkd18tUXNpQ1lQakFUM3BpRk9RRnBrZlF3?oc=5",
+   "s": "scanx.trade",
+   "d": "2026-12-13",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "South Africa’s copper ambitions get a boost as Orion revives Prieska mine",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3UzOW9rNC1ZakR6WjJ0V3hWNlIzcW5DYXBnTUY5ZkU1TkZiaWQ5Ul81U0g2ODhSMjZkbkY2TUR6TmNySEdLSmZ0cEthMzQwYW5NVF90ano1NFp4aUpYYjNPWkRrUXlfS3NGbV9yYXg3bm4yNEg4SUQzZFI3UkdGMFdoTlVUR29wempodm8xQ3VIcXN0SjBBaXhzaE13MHU2b2otYXhsQV9LNE8zdm1QSWpjSQ?oc=5",
+   "s": "African Insider",
+   "d": "2026-12-13",
+   "l": "en",
+   "c": "africa"
+  },
+  {
+   "t": "India-South Africa Test Ends in Draw",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uZUNIRnUteWxhTGhFYUJOZUlUTi1LMVlQb1lReTAteWVJYVp5WWFhZ3FOM0t2SWZLSV80UkhabW00SUpULVEtbDNWR3FGVnBKSnR6VENHQU1Ta20tcGc4X1hDOXpCcWlWSWdlaTZwbw?oc=5",
+   "s": "Udaipur Kiran",
+   "d": "2026-12-13",
+   "l": "en",
+   "c": "africa"
+  },
+  {
+   "t": "Hindustan Zinc Uses 892 Million Units of Renewable Electricity in FY26",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0hYQnVidTRoUUxyRmFndzg0cEN6LU9fblZYQXVOVTNmTUJBVkp4a2hhVU9HNENqV25KSlVuRlhteGtSenpvZUswRXJxVXZiUFlJTk44NTdydmtjZktSVTdVcGpVTkxmQVctaEVqWXBUUG0wZ2M5SmZmb0FJQTBrSVA5aDZNSHo2TzRuYnItb1dQWm4wREhFOTRmWG0?oc=5",
+   "s": "Udaipur Kiran",
+   "d": "2026-12-13",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "India vs Sri Lanka ODI: Live Streaming Details and Match Insights",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFdsNVlWSVZ6dlZNUXN1STJSUlp5bVhCTjZBR256WF9TdGE3NVlkSDFMZVloNnYzdFJGbjFjTThjWnRGR3VhNHBrMXd2c1RoVC1ZS2lGTnNUYmtUREV4cmE0TEF2N2VTRWo3R2M4UGYxZzZKZDM0Y3VWc04zektaZG5MOG1RbFdhOHhIYUxPcGRGZGo5?oc=5",
+   "s": "Udaipur Kiran",
+   "d": "2026-12-13",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "[Overnight Market]",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1BEM2RNX192LXpuWGtSOThseUNoOGJzelBlaXE4N2NERHVKdnhfYXlxZW5vaWN3Wk95WXVySlhKdUFKa3AwSS01bThlZ3ZTZGdvQllIcjhwTHEzLWpadHRlOUZjN044ZllBUmt4Sjl4anFVbVh6R3d1YzM3MU1mTGxYZnliRHFNY0dTS0JTcEVrN1YxQ2c?oc=5",
+   "s": "Shanghai Metals Market",
+   "d": "2026-12-12",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Global copper hits a two-week low",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EVmhuU0VfMmI2LXFIVGpBU3hpeUowM2hhMkR0TXJQdmZjN2thTGd0bDZvS3dJY3pBR2lOb2ktcU1BNC1yQjJTQUNGNzBwREZTU2xkcFIwc1JkclhOQVdQMlFOal9YRzAtekQxTVZpeXRvb0dZemxGZFU4WG9hQjQ?oc=5",
+   "s": "IDNFinancials",
+   "d": "2026-12-12",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Who put anti-Tinubu adverts on Miami’s roads before the G20",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0Fya1QwcUtoOV9IQ3pCeVlEOVNuQ1ZxNVhlNWp1ZHluc2gwSTBfUlgySUJSS0ZSNjI5S0h3SFdGRk10VkhRb0U5YUhkUWpIWERUOXg2RDgzcDQyVmFRYTd1QXVUa1pZejJJV1JDNDZkUWtOWUNCd1dYWFZ6SGZuRGprQnBXQ01ZMk5Hd0Zscm8wRXE3VUUxa09JYWpia2M0RXFPT3lfVUVma0tzM2dObXlYbEdTNWRwc2pYTG5YM3RnU1R1cUlpY19JenoyMGN4X3B4TkJ6M2hWdw?oc=5",
+   "s": "Townpress Newspaper",
+   "d": "2026-12-12",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "أسعار النحاس العالمية تلامس أدنى مستوى في أسبوعين",
+   "u": "https://news.google.com/rss/articles/CBMisANBVV95cUxOYmdWbWNzZGI0XzFTRWt4T1o2RlFaQmFmeDhGX04tRTQ3aXR2LUtoVnJmSXpJdVpadENPMEN0dlV3U0lkbTJLMlBxZVp3Ml9rLUhnWWxWZ3JucE9uY05QaV9IWjc0SDd3Yk9fdGR4aFhJSHBEY0kyTUNtSEdEakVaXzhGT2VWcjUzdjFhYlZHSzhibm1fR3h0Sy1EM1BvQ2VkbWZSaEtMUE05UlFfMXBwcWtrT2w5UUo0ZjRIa3hxcmF0SjhUTE1hZ0EyZlZMcmI5OGVnWUdjQ1FJdEREQXpNUVJMMThmOUlvcDcxZ0loNWwwR0dSTzhBT2tkcGE1VmtvUzN6R2g1RE9ZVW9vSDhtX2NVZWdHMV9IWTA0REpWRlMzTmRJamlEdVF2T2JkTXRxUEYyTUI3R0Qxa2VnaHljUncxekxRcl9DRkVTS2Jyc0pZMVlaSUc0aUo5T3pfQzI0OGFkbl9UUjhMTEVPVjVRemVuUEVIU2RzLTc1bkltcmdubmJBYUlRNkZ0TU5RUW05UnR1bUxqQWtLMjY5d2ZSVjBuTDNxZkV4WGQ0TVBNWTk?oc=5",
+   "s": "IDNFinancials",
+   "d": "2026-12-12",
+   "l": "ar",
+   "c": "price"
+  },
+  {
+   "t": "Russian aluminum’s share of available LME stocks at 97% in November",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzFEYS1JUVVhLXU2UHlKUy1jOEsxMklrQzRhZ0tsdUNYYW9tX3pfTTF4UUVfUWFqRUZpYnJxLV9BU1NYLWRqYVFJck52czRMZG1vMmxkdTNOQ0xvUHJyMnc1dzFhYUxBRTVjTlg2bjBhcnZreXlFQmFzMnkwTzhBVnN4TWZLYWdqbUZXYmZyWkJTQ2xOS1lUVw?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "LME aluminum market not functioning, execs say, after latest squeeze intervention",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXQ3MkJJTzJBSld1eHladXNncnJfNVBodHFmV0dQNDJJSUE2QzhDcTRmQm1sRmFtS3NFdmtZTVRxWFBKRnl2dzItNEpqTGJEWjBLaE9mSDZBR3I2Ym51Q1JEYVZJQ2hmT1dZa2tkOTA3dFRIb1hkX0ZiN05PWlRlbXlrQXhBRldEWktYYzFFcldEZ0FRa2l1dURHUlRUaEMtbmFzR0xOMkgwT0k?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Gold price rebounds as dollar, Treasury yields retreat; on track for weekly loss",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNC03Zk5vNEw5Xzdaa296TWo3N3IzOXZCdWN5bWVncld2enRqTm92UXQ1dGNYN3M5Vkl5RTNXcl9SRFNyM0N2VW95Z19lMk1PZmc4UEtVZDFGTHRRc2RFaU1uUFF2VWN1OHFhUkhIT2lLTTdEX2xGeVBlMV9Id0ZyUUQxQW9xT0QzWkJxQmlpbFJNdUJlQkRGQmpodS1kelFQdF85SDdYTjBBUQ?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Hong Kong’s new gold trading hub adopts London’s bullion standards",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ294U2xsT2xVRGJNVkVNdFVvRzA0WTZlT01PeGkxcXZ1dlJiOW1aUmNzUU91RVRKSVlGdXBRS19ub21EYWVxNEI1ZEVEUGtEREN3bVBiV2FJSFNJSndOdENXeW81c1dOZEEtY2lwTXJ4VUtUTVBPT2RJM3REd05XTFltTURmYmVHNmZSdHlUZUxWV2lCcDJr?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Why zinc's $109 premium for prompt metal vanished in just one week",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2h2bnJpemV2N2dlZWFib2FVY1BmLTEwb3NEakFobkJQLTJUVVotN0s3dXB4b0RwZll4QjNDVHJIeFJnamFLTFNhM0FpdDUyUVR5b3luYkk1bEl3MlRKZ0EzQ3VMZEdEVzZwb2hNcFhXbHlMdUJVNEFPdmtaZlVsWHc5dVhWcWplZ0pBbThQQ2MwQmFkaXhkWWFlNGw1dHp5c0hxWDNoUQ?oc=5",
+   "s": "kalkine.co.uk",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Hindustan Zinc vs NALCO Share: P/E, ROE, Dividend and Q2 FY27",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XZGtCakJnYUVhNTRncU1oRUZMT05PX0FXazFRVnpRc2hjd3U1UFF1dENzcFFLTGdaTUpKbWZtT0N5eUFvQUpDd2hxMmN1aFY5UGN1al94WjAyUlhFXzFvX0JOS0gteXM?oc=5",
+   "s": "Univest",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Copper concentrate TC rises sixth week as smelters cap bids",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWdMcFRqcGNyYVdvTUNxZERhaFRTQnVHZTFyZnE1Xy04MzJMRXI5R2hDM3hkNi11ZVctR1E5OE1ONUR2Z0VabFBtclgwazVXeGk0VzlFNnpFbVpCaXBxSlhqRGk2Sm9Wa3ZTR2xWX2lJQWFfUE93Y3hQVHY3alBFeHZNanF3NDZDaGRHT3BBRHByVXdqTVBaNzBUTGVUeG5GOV9yZWpSOVVheXpkU19aaTdQNVJMNkEyM1YzWjhiSlY0VHJIX2NVUFIzUDJvTWs?oc=5",
+   "s": "Shanghai Metals Market",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "London Symposium: Ottawa urged to build BC smelter",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFI2VlhwNWNPdUpCUS1KMy1sU21MVjc5bW9Bek16YnpKSk92d2pjVTdUTmEtbW5oRVIyLW1HTGRQSXc0cEJPZmF4YkFpcGo2MldpN2xudjJKX0VTRThOQUY3NHJBVjJjT1J0UlBCVkp3VzNRcGRWa1NaRlVRQV9OS2Q4ZG0tY1VqQXNsdnJpallDeExrcG5OMzhqbVM?oc=5",
+   "s": "The Northern Miner",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "Chile regulator charges Codelco over mine accident, document shows",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXlSV2FVMVhTZ0RsLXUtLUNDWUpJbVU3SWtZQXlRV1llWF92aE5DRW5tNDdiWGU4Qk1GYk9XekpHNHlpbWZhdVVBRmQ3bW1WRU10MjZiZUppV05oWHozY2MzNWRHMkw1STVBNUgzeUE0NmRUaWRWVE1CcHNicWRCS3FIaV9FQ3k2NWFRZjZlLVR1dzdZRHczNQ?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "Democratic Republic of the Congo - Resources, Power, Economy",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVGU3TWZYVXMxX0lwZ3B3YVIzX2p1MjVNVExCdnpEb2dKbHdSS25GWjBaVTNGNFVibTd1eFV3a3FCQ2VDYzlNWllKeDQzVzVPT2szUDRqdUczWmg0NDlXc08wdWtEUWFiMWRiSHM4alJfTG0wQkstVnFWeWlLUGowb0hnajZrX1BxblFxSE1B?oc=5",
+   "s": "Britannica",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Korea Zinc to work with South Korean gov't on critical minerals stockpiling",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUm1BcDBHWnFNek5zX096bHRWVTJBXzB6YkZtbjhmbGNBOEt4b2FGcnNuZnVZT191RUF5LVZWdm9WOUNpVk5HV0MzdVFXTjFkOEpOTUtnX2R2S0dVV0dMeXZjOFZiZmpPTHV4UzR1dEk3SV9ZdVlfNlFzNFFjR0tLRGVHaWlTeThIWDk1ZjZjbEtiUk5CVF80UkNZMDJHUzFEbWZUWnpfakU5Y294Q1duemNUWnVucG8?oc=5",
+   "s": "Mining Magazine",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "South Africa says ambassador lacked mandate for reported US trade offer",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYm1rRmRuZVpfNlpxaElNNkI5V2NRWWRGMFQ1VlJIc0FPaUkwdGlpV2JiSFNZTkdjcWtJeU10TXhZZWV1bGZfY0FtcjBRcGVzeFd2S0dFYWxvMHYwaE00MmRFMHVZLXREb1dWTndLdzdjWTBxaWxDQXc1RElxenNBelJWQUFNQjVQVEFSenhjbzRjeF9UQnVhRUFlcU1jZUtH?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "africa"
+  },
+  {
+   "t": "Texas taps rainy-day fund for $500 million gold buy",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tdDk2d1hmU1Q3eklrLThLXzQ1azl2b3Faem9KazRFZFpydHBEQW8wSzhoTWl0dUplMlJhNEVNRndMZ0tBbDdjU2FzckFiWjdDNWdCYllrUkk2ZVd3MldaM3lxRjhmeFNReDBEaGs0SkM4amM2SXc?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "RNS Hotlist December 10: Arc Minerals, Eco (Atlantic), Ensilica, Great Southern, Ondo, SEEEN, Talisman, Zinc Media",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeEhLTnpuaDFienNsZkMyeVM4M2phY3VVanBJeDlSQ3ZFNzFpNFpaNEtRR0d2ZFp0aHZRWW5xaWk1VmdBNFdsVHlieWMtZ3UwcENrcW1sMTlnTldVUkRPQ3hqRnZvamlZbEk4cng5aV8zaFc0b1NTbDJTQi1fY1dfbDQtZV9ENHctSk9LRUtnQVdkeEN3UUxrWHMxbTNCaE84S19hUEdnTDRqWWtmc2NKVnFOeFJBcU9TYnhPS2Fvc0JrTU5YVWFvRWxkdDdRYmwzck13TExUbw?oc=5",
+   "s": "Vox Markets",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "Indian billionaire Anil Agarwal's Vedanta to invest $8.6 billion to double zinc output",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQzE2eHRYdi12ejJBczEwdUo5LXhYLUczSWhZa3V5QzJFN2VqeTFVcGVYdWl3T3hJUlhiME1CMmZhUTVmN2dSdGw3MThXQWZfTUlfV2RVN2RscnhEd2ZiUXVaX1Q0b1U0M2xqaFVPM3dIRUN6ZTBIWVNadDRoYlU0eXE2Sml6S0xhbjExcTd2VTIyekxnOTdKMGZtM3FtcEUxRlNaaEFNR21Ja2UyNDUwVUQxakFWYlJyZmVCVVhJanhHYWFxMlVN?oc=5",
+   "s": "Billionaires.Africa",
+   "d": "2026-12-11",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "تباين مؤشر المعادن الحيوية .. تراجع النحاس والألومنيوم وصعود الزنك والقصدير",
+   "u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9yVmU5Z1g0UUtsRk5QTHBhdi04emlvN1E5Wmt5aTNYdk1RNVB0dHVtX3Q1a0VmS0tkb3BPMVNncW9FOXB1?oc=5",
+   "s": "جريدة الدستور",
+   "d": "2026-12-11",
+   "l": "ar",
+   "c": "price"
+  },
+  {
+   "t": "Daily round-up: Zinc and copper lead LME price gains; Fed raises interest rates",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclJQeDI5UWlteUREa0x3T3BveHNIekZoT1JqdE1yeXMtMDZzSFZDa043ejlnUmpFVjJ3NjlHME96Z0lnUkpLNlhmWi1jZGEyM3pKUEVjVnBuNTUtTVFQOEV4T0tvcW55Tk5kSFVPeFAyX203eWQ0Y201RTR6Y2RVTGdyTWtCdnNjWGxfalNVYm0zZTVYTTNzS2lsWk1OYzZkNXRhY2hBS1dBczQ0aDkyOUFYUHB5ZFh6Ry1qeTk0MVo?oc=5",
+   "s": "BigMint",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Copper Declines as Fed Tightening Pressures Demand Outlook",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUV3VGEtU1ZwbTZzYkItZURVZzVrYzVPMnZjVmRXaDdGRTJoQ2VjWnJTM2JYV3dVTm4zV2ZSUnlETFQ4aVY0cndlR3Joc0ZvRFhtdjhud21MVUdvLXBWblNGdm5PRkM3OFE1djBienEzaVRZUUhpUG9HaWxxSzhicTd6WWd1N2dfNmJTdTc4UDY5TWhpdG1VcEhlU3VWVHR0aGhzSjFMRExabkw4ZlE?oc=5",
+   "s": "Bloomberg.com",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Copper price pulls back on strong dollar, worries of higher rates after US data",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNDNtQnlNTXpWbXJid0pNQ3cwb1RCUS1BNjFaMFFwazVTMTA2TVFwLUxhSnI2MF9Ud3lqUTc1eHhGYUJjTFIxbDlLWWN0Nlg1bnVpSEVzSWtkdG9KeG1jZlNSNzZ1MFRLQm8xU0FYVjBTb25DZWcwNDZTWWdVaHN4aF8tdElNZzdZdFJQZ1FicXFTVDZBZmlqakJrMExBZHZrWmxqWGQ3emJ4YVZzZnU3eWV3VWY0a1NRZXc?oc=5",
+   "s": "Kitco",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "London Metal Exchange (LME): Meaning, History & Contracts",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4d3BDZHNxVTNGaW1sR2N0VGNULUtqandzOFh1bDduYXpNaTRJajdndzZpdEhlM2p5aVF5YXB3NzZhVUdtSmxhUjFUazloc2xrc3BPNWhn?oc=5",
+   "s": "Groww",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "LME takes further action to calm squeezed aluminum market",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXphU2JxQjdhNGpIb0xpZ09wLTBhSkRzQlVnWDlPYlpHaHFNVFUxWjcwQnFoRzB5RmhCYnlpTHZNS0M3aE14YTNVS09HZ3dQTloyQS1sOEpKWDk5R2M0Q3BiTFRQQU1XRG83NWFFMC1kZVdrUDZJaGNuUDBlQlhiWU1NaWxiRzQzRklYLWlR?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Gold price set for biggest intraday drop in over two weeks as Fed outlook weighs",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS0d6U3ZUUC14R0c2emdLOTF2bVZVSmlhLXc5RkV2emtZXzBPRUY2cDZFZ2tINS1iMG5XTWs1UjVwWEZmREFvXzMzOUJ5dTdBSzVQWTJXVG05cV9pQTRIX2FwbGZ6VmVGN0VfVVRYRER2QTE2QUhXbXVUejA0WnRQc1dqdWdvUWI1WE5zOHpjekRjR1ZuU0lYRzM5ZzBGU19nWkp1cGQ2Y1JDOVox?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "HUB Cyber Security eyes $350M deal with Brazilian Transition Metals",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVUliX0ZKQVlINWVjQkxJMTYzdFFXSktBWExzRnNjRTRlcDBIX1FrQ3VNdmo3OElYVlB5cGNhNGN6OE9ma2pqS2RNRmE0Sy1TTGVKOVhOWHpMNWRxbHI3VjVBN1BmcEU0QUo1czJYbEdYTDN3YVJxbGFaNjRFMjhnVnNvM1pYMTV2WXc2WGJEMUxTSnpt?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "How Does Hindustan Zinc’s Q3 Look Amid Falling Metal Prices?",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdy1OYmtuZHcwcDFxSm0yS015WF9seFFhQUFDUDluY0h2X2hNUHhnSzlIZVVpODZtN3FxQjkyaS14UXdrQTNMQlQzWTZXMktsSHBvNXhVMXZNQWZKSC1mSE5BbU5ZNjFUNzE0V0twbi1xOHF2cXBwc1hDUk5PcDROa1NaUzlYaWdTaXZXbVRneXJtUDYyMjVQOVhHXzd2LXJ1QUQzd1ZwRXM?oc=5",
+   "s": "Trade Brains",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "BMC secures buyers for all early KZK output",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRFJYbVF4c2tCamNLVnVjdWhINEhiODNLaUJkU0h6X0ZIUWl0Wkw2WThzU00yVzhoSHY1SURXcVViWnUwY1NsMldCVS1GUlJ1VXZMdDFXVldaUEx6UDRLNWxGZEJ4OVdvdE80NnhyYVdaV3pTUkZpUTdFVUZqQldBU3dENTlNVUJ5N0dDOGFrSWExSTVTY19tVGdHMjZKVTZKV1NpSERCVEd5SzdUNUhlUWNQcTZuM2x1NTRJZkt3?oc=5",
+   "s": "North of 60 Mining News",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "Codelco chair sees up to $800 million smelter cash loss in 2026, La Tercera reports",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONjU0Y1BlR1pJZy1BUzFaTElkc0RQQ0lfTXc4SVhRUWg3SjljLUdYVG5PWkZSZ1Bra0JscjMySDRTRW9YdzhUTWxEQTA0ZElyREN1WjRDX0hCSjRBNUNCR0lOOGlrbVNXRy04RGF4RDM3SDZMWjNLZ0lCTU01aXJmWDlPTDU1WnJPdHFyX3hGTHZ2SHc3M3RfcTc0dmhkdTRaWHkyUE4wUkYyVi1oVGQxd21UT2QtQQ?oc=5",
+   "s": "Kitco",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "Australian miner Fortescue prices $450 million inaugural Panda bond offering at 2.5%",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmkyalhyVHIxZWx0YVRoWlpna0tGS25HcTVxRUYtOWxNZ2pHMk9oOHU2T1BWdjlKREstNXkwRW1Xak9JM0o1Smgtb1dPME5xWEl0cUhrZ0luWTNWTUQyQ29OVGRNMmE3RWdnS1lZcXY3cFJiVFZRVkZheTh6MXM0c0l5T1dnV0ZaVmVIMkI4SzJQWTdhUHlDU3NPNTVENVdPdTdZcEVpZ2pBby0xa3Zj?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "supply"
+  },
+  {
+   "t": "Prieska Copper Zinc Mine, South Africa – update",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTJkelhZSmw3WHJyeklMSGwwZ1dNY2hCZ3BJem5UU1dOMHl0V005RTl1R0dydGFaeTBfd3VSajlQVTJ1RU1IM3RURDhMMi1IUTlnczBzQ3J4aDVfdVM4X0JrQ1BJMmwyNGRLNXUwaVktRGFfay1jRjBsV25YT3pTeU1waGhlTzY5bjN0dE9UZjE5Mm9qVk1v?oc=5",
+   "s": "Mining Weekly",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "africa"
+  },
+  {
+   "t": "ZincFive Expands European Operations to Support Global Growth",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQU52OWZLQVMtZ2pnQU5JZUFKdU51VWNkUkhLQVk1YkJ3cWoxZnNUYUl5SGdnU1N2Z0lmQjNBTkxWRk82UW5uNFZ6MUZPSWlFTC1oOUEtVGpKOHk3dlpVVWhORFNlMkJXbnpFbGREc3BZdVZONkdRanhCYjIxTjBJU0YtWkxGLS00TDBqTE85RWxYYUl2cVVZbEd1Z0lfMDM4MkE?oc=5",
+   "s": "citybiz",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "price"
+  },
+  {
+   "t": "Unprecedented volumes on Africa’s biggest heap leach pad project",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDM5V3FQZUUwQ2ZCeV9mNmtmM0xPU2ZUb04wZUZjMzBhRXgtTW9iZ3BWTGtOMXZjR2pFYXJQUmtNRHpFWGJ6eE44bGFTeTRhREtnZDRkcW9QWmJONktLbzhMak4tXzVpbW9JYnRnVGZqY29zcHBLMzNtOVBNNlJYOHo5ZmxFUXRSLWkwUGRNMDQ0aEJ2blZkb2twazc?oc=5",
+   "s": "Mining.com",
+   "d": "2026-12-10",
+   "l": "en",
+   "c": "africa"
+  }
+ ]
+}
