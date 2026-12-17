@@ -5,21 +5,21 @@
    "url": "https://www.westmetall.com/en/markdaten.php",
    "ok": true,
    "err": "",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   "news_en": {
    "name": "Google News (EN)",
    "url": "https://news.google.com/search?q=zinc%20price",
    "ok": true,
    "err": "",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   "news_ar": {
    "name": "Google News (AR)",
    "url": "https://news.google.com/search?q=%D8%A7%D9%84%D8%B2%D9%86%D9%83&hl=ar",
    "ok": true,
    "err": "",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   "ilzsg": {
    "name": "ILZSG",
