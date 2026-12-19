@@ -5,13 +5,13 @@
    "url": "https://www.westmetall.com/en/markdaten.php",
    "ok": true,
    "err": "",
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   "news_en": {
    "name": "Google News (EN)",
    "url": "https://news.google.com/search?q=zinc%20price",
-   "ok": true,
-   "err": "",
+   "ok": false,
+   "err": "feed error: HTTP Error 429: Too Many Requests",
    "updated": "2026-12-18"
   },
   "news_ar": {
@@ -19,7 +19,7 @@
    "url": "https://news.google.com/search?q=%D8%A7%D9%84%D8%B2%D9%86%D9%83&hl=ar",
    "ok": true,
    "err": "",
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   "ilzsg": {
    "name": "ILZSG",
