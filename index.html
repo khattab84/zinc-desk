@@ -109,7 +109,7 @@ function copyBrief(b){const l=P.history[P.history.length-1],fx=X.history.at(-1),
 document.addEventListener("input",e=>{if(e.target.closest("#cl"))calc()});
 const FL=new Map(),ago=d=>(Date.now()-new Date(d))/864e5;
 function sb(n,u,d,max,bad,err,chk){const r=chk||d,s=bad||!r||isNaN(ago(r))||ago(r)>max;if(s)FL.set(n,[u,err||""]);return `<div class="sb"><span>${t().src}: ${n}</span><a class="bt" href="${u}" target="_blank" rel="noopener">${t().op}</a><span class="${s?"dn":""}">${s?"Need to be updated":t().lu+": "+d+(chk?` · ${t().ck}: ${chk}`:"")}</span></div>`}
-function srcs(){const S=ST.sources,W=S.westmetall,h=P.history,w=sb(W.name,W.url,h[h.length-1].d,4,!W.ok,W.err);$("s1").innerHTML=w;$("s2").innerHTML=w;
+function srcs(){const S=ST.sources,W=S.westmetall,h=P.history,w=sb(W.name,W.url,h[h.length-1].d,3,!W.ok||ago(h[h.length-1].d)>10,W.ok?(ago(h[h.length-1].d)>10?"no new LME price for 10+ days":""):W.err,W.updated);$("s1").innerHTML=w;$("s2").innerHTML=w;
 $("s3").innerHTML=sb(S.ilzsg.name,S.ilzsg.url,F.asof,200);$("s4").innerHTML=sb(F.fsrc.name,F.fsrc.url,F.fsrc.d,60,0,"",F.fsrc.chk);
 $("s6").innerHTML=S.fx?sb(S.fx.name,S.fx.url,(X.history.at(-1)||{}).d,3,!S.fx.ok,S.fx.err):"";$("s7").innerHTML=sb("MetalMiner (2026 start/peak/low)","https://agmetalminer.com/2026/12/16/metals-prices-2026/","2026-12-16",400);$("s5").innerHTML=["news_en","news_ar"].map(k=>sb(S[k].name,S[k].url,S[k].updated,3,!S[k].ok,S[k].err)).join("")}
 function all(){FL.clear();head();kpi();chart();fund();news();inds();egypt();alertsUI();srcs();const a=$("al");a.hidden=!FL.size;
