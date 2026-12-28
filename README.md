@@ -7,3 +7,10 @@ Static dashboard (GitHub Pages) + daily GitHub Action that refreshes `data/*.jso
 4. `data/fundamentals.json` (ILZSG, forecasts, drivers with `u`/`d` source link+date) is edited by hand after each ILZSG release; items older than their limit show "Need to be updated".
 5. `data/status.json` is written by the Action; a failed/changed source page turns the top banner on.
 Price source: LME official prices via westmetall.com (check their terms of use). News: headlines + links only.
+
+## Alerts and Egypt section
+- Each run writes `data/alerts.json` and sends NEW alerts as a GitHub Issue that @mentions you (GitHub emails you / pushes to the GitHub mobile app).
+- Optional Telegram push: create a bot with @BotFather, add repository secrets `TG_TOKEN` and `TG_CHAT`.
+- Rules live in `scripts/update.py` (daily move >=2%, LME stocks +-5%, cash/3M flip, 30-reading high/low, USD/EGP +-1%, source down, Egypt/Suez/tariff news).
+- USD/EGP from open.er-api.com (free; attribution: "Rates by Exchange Rate API").
+- Import calculator: you enter premium, freight, insurance, duty and VAT; nothing is assumed.
