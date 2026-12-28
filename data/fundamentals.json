@@ -1,6 +1,9 @@
 {
  "asof": "2026-10-19",
- "source": "ILZSG Oct 2026 (via INN / Reuters)",
+ "source": {
+  "ar": "ILZSG أكتوبر 2026 (عبر INN وReuters)",
+  "en": "ILZSG Oct 2026 (via INN / Reuters)"
+ },
  "rows": [
   {
    "k": "usage",
@@ -39,7 +42,8 @@
   },
   {
    "who": "Analyst poll",
-   "v": "3,487 $/t"
+   "v": "3,487 $/t",
+   "who_ar": "استطلاع محللين"
   },
   {
    "who": "Fastmarkets",
@@ -60,21 +64,24 @@
    "ar": "رسوم المعالجة الفورية سالبة: ‎-155 إلى -195 دولاراً/طن (cif الصين)",
    "src": "Fastmarkets, 27 Nov",
    "u": "https://www.fastmarkets.com/insights/five-takeaways-from-the-2026-antaike-zinc-and-lead-conference/",
-   "d": "2026-12-01"
+   "d": "2026-12-01",
+   "src_ar": "Fastmarkets، 27 نوفمبر"
   },
   {
    "en": "Nyrstar stopped zinc output at Budel (Netherlands) on 30 Nov",
    "ar": "نيرستار أوقفت إنتاج الزنك في مصهر Budel بهولندا في 30 نوفمبر",
    "src": "Nyrstar / Fastmarkets",
    "u": "https://www.nyrstar.com/resource-center/press-releases/nyrstar-budel-to-stop-zinc-production",
-   "d": "2026-11-26"
+   "d": "2026-11-26",
+   "src_ar": "نيرستار / Fastmarkets"
   },
   {
    "en": "China refined exports 165,814 t in Jan–Oct, +587% y/y",
    "ar": "صادرات الصين من المكرر 165,814 طناً في يناير–أكتوبر (+587%)",
    "src": "Chinese customs via Fastmarkets",
    "u": "https://www.fastmarkets.com/insights/five-takeaways-from-the-2026-antaike-zinc-and-lead-conference/",
-   "d": "2026-12-01"
+   "d": "2026-12-01",
+   "src_ar": "الجمارك الصينية عبر Fastmarkets"
   },
   {
    "en": "Gamsberg Phase II commissioned, capacity ~500 kt/y zinc in concentrate; Kipushi up to 290 kt in 2026",
@@ -82,14 +89,16 @@
    "src": "Vedanta (Business Wire); FurtherAfrica; Ecofin",
    "u": "https://finance.yahoo.com/markets/commodities/articles/vedanta-ltd-doubles-zinc-capacity-171900174.html",
    "d": "2026-10-19",
-   "chk": "2026-12-22"
+   "chk": "2026-12-22",
+   "src_ar": "Vedanta (Business Wire)؛ FurtherAfrica؛ Ecofin"
   },
   {
    "en": "China zinc demand growth slows to 0.3% in 2027 (1.8% in 2026)",
    "ar": "نمو الطلب الصيني يتباطأ إلى 0.3% في 2027 (1.8% في 2026)",
    "src": "ILZSG via INN",
    "u": "https://investingnews.com/daily/resource-investing/base-metals-investing/zinc-investing/zinc-forecast/",
-   "d": "2026-11-26"
+   "d": "2026-11-26",
+   "src_ar": "ILZSG عبر INN"
   }
  ],
  "fsrc": {

@@ -1,11 +1,13 @@
 """Daily refresh: LME zinc price/stocks (Westmetall) + news headlines (Google News RSS). Keeps old data on failure."""
-import os,hashlib,json,re,urllib.request,urllib.parse as up,datetime as dt,email.utils as eu,xml.etree.ElementTree as ET
+import os,sys,hashlib,json,re,urllib.request,urllib.parse as up,datetime as dt,email.utils as eu,xml.etree.ElementTree as ET
 H={"User-Agent":"Mozilla/5.0 (zinc-dashboard)"}
 def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30).read().decode("utf-8","ignore")
 def load(p): return json.load(open(p,encoding="utf-8"))
 def save(p,o): json.dump(o,open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 def num(x): return float(x.replace(",","")) if re.fullmatch(r"-?[\d,]+(\.\d+)?",x) else None
 
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from classify import classify
 TODAY=dt.date.today().isoformat(); ST=load("data/status.json")["sources"]
 def mark(k,ok,err=""):
     s=ST[k]; s["ok"]=ok; s["err"]=err
@@ -26,10 +28,10 @@ def prices():
     p["history"]=sorted(h,key=lambda x:x["d"])[-500:]; save("data/prices.json",p)
     mark("westmetall","stock" in rec,"" if "stock" in rec else "stock row not found: page layout changed")
 
-Q=[("Egypt customs imports steel metals","en"),("Suez Canal Red Sea shipping freight","en"),("مصر الجمارك استيراد المعادن الدولار الجنيه","ar"),("zinc price LME","en"),("zinc smelter concentrate treatment charges","en"),("zinc Africa OR Egypt OR Gamsberg OR Kipushi","en"),("الزنك الأسعار العالمية","ar")]
+Q=[("zinc price LME","en"),("zinc smelter concentrate treatment charges","en"),("zinc Africa OR Gamsberg OR Kipushi OR Nyrstar","en"),("galvanized steel zinc demand","en"),("copper aluminium LME base metals price","en"),
+   ("Egypt customs imports steel metals duty","en"),("Suez Canal Red Sea Hormuz shipping freight","en"),("الزنك الأسعار العالمية","ar"),("مصر الجمارك استيراد المعادن الدولار الجنيه","ar"),("قناة السويس البحر الأحمر الملاحة الشحن","ar")]
 EGW=("egypt","suez","red sea","مصر","المصري","السويس","البحر الأحمر","الجنيه")
 RK=("tariff","duty","duties","export ban","export tax","quota","anti-dumping","antidumping","sanction","strike","force majeure","shutdown","closure","halt","disruption","attack","reroute","customs","رسوم","حظر","جمارك","الجمارك","إغلاق","إضراب","عقوبات","تحويل مسار","هجوم","قيود")
-CAT=[("egypt",EGW),("africa",("africa","egypt","gamsberg","kipushi","namibia")),("china",("china","chinese","smm")),("supply",("smelter","mine","output","concentrate","treatment","tc ","budel","supply")),("price",("price","lme","stocks","inventor"))]
 def news():
     items,seen,cnt,err=[],set(),{"en":0,"ar":0},{}
     for q,l in Q:
@@ -40,17 +42,22 @@ def news():
             t=it.findtext("title","");s=it.findtext("source","") or ""
             if s and t.endswith(" - "+s): t=t[:-len(s)-3]
             if t in seen: continue
-            seen.add(t); lo=t.lower(); cnt[l]+=1
-            c=next((k for k,w in CAT if any(x in lo for x in w)),"price")
+            seen.add(t); cnt[l]+=1
+            c=classify(t)
+            if not c: continue
             d=eu.parsedate_to_datetime(it.findtext("pubDate")).strftime("%Y-%m-%d")
-            items.append({"t":t,"u":it.findtext("link"),"s":s,"d":d,"l":l,"c":c})
+            items.append({"t":t,"u":it.findtext("link"),"s":s,"d":d,"l":l,**c})
     old=load("data/news.json")["items"]
     for l in ("en","ar"):
         ok=cnt[l]>0 and l not in err
         mark("news_"+l,ok,"" if ok else err.get(l,"0 items parsed: RSS format or query changed"))
         if not ok: items+=[x for x in old if x["l"]==l]
     items.sort(key=lambda x:x["d"],reverse=True)
-    save("data/news.json",{"updated":dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),"items":items[:60]})
+    per,out={},[]
+    for x in items:
+        per[x["c"]]=per.get(x["c"],0)+1
+        if per[x["c"]]<=20: out.append(x)
+    save("data/news.json",{"updated":dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),"items":out})
 
 ST.setdefault("fx",{"name":"USD/EGP (ExchangeRate-API)","url":"https://www.exchangerate-api.com/docs/free","ok":True,"err":"","updated":""})
 def fx():

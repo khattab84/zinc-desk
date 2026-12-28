@@ -14,3 +14,6 @@ Price source: LME official prices via westmetall.com (check their terms of use).
 - Rules live in `scripts/update.py` (daily move >=2%, LME stocks +-5%, cash/3M flip, 30-reading high/low, USD/EGP +-1%, source down, Egypt/Suez/tariff news).
 - USD/EGP from open.er-api.com (free; attribution: "Rates by Exchange Rate API").
 - Import calculator: you enter premium, freight, insurance, duty and VAT; nothing is assumed.
+
+## News classification
+`scripts/classify.py` decides each headline's group (zinc / other metals / Egypt / shipping), tags (China, Africa) and the bilingual "relevance to zinc" note. Edit its word lists to tune; items matching nothing are dropped. Headlines stay in their original language (no translation service is used).
