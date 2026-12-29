@@ -9,11 +9,32 @@
    "u": ""
   },
   {
-   "k": "srcnews_en2026-12-29",
+   "k": "srcwestmetall2026-12-29",
    "lvl": "high",
-   "ar": "مصدر متوقف ويحتاج تحديثاً: Google News (EN)",
-   "en": "Source needs update: Google News (EN)",
-   "u": "https://news.google.com/search?q=zinc%20price"
+   "ar": "مصدر متوقف ويحتاج تحديثاً: Westmetall (LME)",
+   "en": "Source needs update: Westmetall (LME)",
+   "u": "https://www.westmetall.com/en/markdaten.php"
+  },
+  {
+   "k": "nb2519671",
+   "lvl": "watch",
+   "ar": "Copper falls as US dollar stays high after Cuba strikes",
+   "en": "Copper falls as US dollar stays high after Cuba strikes",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0pQRjI2SkN3eW94aGFkeE96RXZOTXdoZnFVSGswdVNCN0tmYjh1cmdWYWFQU3BzNHkxXzlUVWp3d19zOWVnY1ZCYXVWRHprWWNJUDl2c1V3YWk3aGplYjRzbS1KZktwcXVIa3BrMlhKLXE3OE5CWHhGRWpDMjJpQU84czU?oc=5"
+  },
+  {
+   "k": "n50138f47",
+   "lvl": "watch",
+   "ar": "How shipping lines turned global disruption into pricing power",
+   "en": "How shipping lines turned global disruption into pricing power",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVFA0SmZneDNEVGI2VTNvcERreFFoQ0RwWEdtZ2MwbWtXWTVXamE5emc4YUtCTDBBOGpYRGtSYlVvdHdQVFdZblBtYW14Zy03Vm9tY21KaTdBN3ZxQlExQ01XSmRVNkJvN3d6bzEtTGJ2RVBJa3VNdll2aTF2TnlGMV94NXZ6WmJ6bzlRWUFwaTY?oc=5"
+  },
+  {
+   "k": "n75d2aa4f",
+   "lvl": "watch",
+   "ar": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+   "en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
   },
   {
    "k": "n625bc44f",
@@ -28,13 +49,6 @@
    "ar": "مع محاولات استعادة حركة الملاحة.. قناة السويس ترفع رسومها على 12 فئة من السفن اخر الاخبار",
    "en": "مع محاولات استعادة حركة الملاحة.. قناة السويس ترفع رسومها على 12 فئة من السفن اخر الاخبار",
    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ySW5TaGFkRlRTSmNyTlU4LURqQXhkOHZGTnRjZVJVMW1SNFdQaU9OQ0tQYTFuUU5YOGoyRmc0c1dOZ29jTXkzNHRpRllFRmttbGc?oc=5"
-  },
-  {
-   "k": "n75d2aa4f",
-   "lvl": "watch",
-   "ar": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
-   "en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
   }
  ],
  "sent": {
@@ -43,6 +57,9 @@
   "n625bc44f": "2026-12-28",
   "nfa3ee6c1": "2026-12-28",
   "n80c67a2b": "2026-12-28",
-  "srcnews_en2026-12-29": "2026-12-29"
+  "srcnews_en2026-12-29": "2026-12-29",
+  "srcwestmetall2026-12-29": "2026-12-29",
+  "nb2519671": "2026-12-29",
+  "n50138f47": "2026-12-29"
  }
 }

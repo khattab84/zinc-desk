@@ -3,16 +3,16 @@
   "westmetall": {
    "name": "Westmetall (LME)",
    "url": "https://www.westmetall.com/en/markdaten.php",
-   "ok": true,
-   "err": "",
+   "ok": false,
+   "err": "price row not found: page layout changed",
    "updated": "2026-12-29"
   },
   "news_en": {
    "name": "Google News (EN)",
    "url": "https://news.google.com/search?q=zinc%20price",
-   "ok": false,
-   "err": "feed error: HTTP Error 429: Too Many Requests",
-   "updated": "2026-12-28"
+   "ok": true,
+   "err": "",
+   "updated": "2026-12-29"
   },
   "news_ar": {
    "name": "Google News (AR)",
