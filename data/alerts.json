@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "items": [
   {
    "k": "hi2026-12-24",
@@ -9,11 +9,11 @@
    "u": ""
   },
   {
-   "k": "n75d2aa4f",
-   "lvl": "watch",
-   "ar": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
-   "en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
+   "k": "srcnews_en2026-12-29",
+   "lvl": "high",
+   "ar": "مصدر متوقف ويحتاج تحديثاً: Google News (EN)",
+   "en": "Source needs update: Google News (EN)",
+   "u": "https://news.google.com/search?q=zinc%20price"
   },
   {
    "k": "n625bc44f",
@@ -30,11 +30,11 @@
    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ySW5TaGFkRlRTSmNyTlU4LURqQXhkOHZGTnRjZVJVMW1SNFdQaU9OQ0tQYTFuUU5YOGoyRmc0c1dOZ29jTXkzNHRpRllFRmttbGc?oc=5"
   },
   {
-   "k": "n80c67a2b",
-   "lvl": "high",
-   "ar": "قناة السويس ترفع رسوم 12 فئة من السفن لمواكبة تعافي الشحن العالمي",
-   "en": "قناة السويس ترفع رسوم 12 فئة من السفن لمواكبة تعافي الشحن العالمي",
-   "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE13dllWMnRNLVdFM1UzdDA5OXJad0lsazlHV2czQV9aNTZfbk50b25rSzd5eDRDYmJJaWdF?oc=5"
+   "k": "n75d2aa4f",
+   "lvl": "watch",
+   "ar": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+   "en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
   }
  ],
  "sent": {
@@ -42,6 +42,7 @@
   "hi2026-12-24": "2026-12-28",
   "n625bc44f": "2026-12-28",
   "nfa3ee6c1": "2026-12-28",
-  "n80c67a2b": "2026-12-28"
+  "n80c67a2b": "2026-12-28",
+  "srcnews_en2026-12-29": "2026-12-29"
  }
 }
