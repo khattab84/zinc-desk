@@ -8,6 +8,7 @@ def num(x): return float(x.replace(",","")) if re.fullmatch(r"-?[\d,]+(\.\d+)?",
 
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from classify import classify
+import notifier
 TODAY=dt.date.today().isoformat(); ST=load("data/status.json")["sources"]
 def mark(k,ok,err=""):
     s=ST[k]; s["ok"]=ok; s["err"]=err
@@ -78,6 +79,24 @@ def notify(new):
         t,c=os.environ.get("TG_TOKEN"),os.environ.get("TG_CHAT")
         if t and c: post(f"https://api.telegram.org/bot{t}/sendMessage",{"chat_id":c,"text":title+"\n"+txt,"disable_web_page_preview":True})
     except Exception as e: print("WARN telegram",e)
+    try: instant(new)
+    except Exception as e: print("WARN instant",e)
+
+DIGEST_CRON="0 6 * * *"
+def deliver(subject,wa,txt,html):
+    for name,fn in (("email",lambda:notifier.send_email(subject,txt,html)),("whatsapp",lambda:notifier.send_whatsapp(wa))):
+        try:
+            r=fn(); print(name,"->","not configured (skipped)" if r is None else "sent: "+(r if isinstance(r,str) else "ok"))
+        except Exception as e: print("WARN",name,type(e).__name__,str(e)[:140])
+def instant(new):
+    hi=[a for a in new if a["lvl"]=="high" and not a["k"].startswith("src")]
+    if hi: deliver(*notifier.build_instant(hi))
+def run_digest(A):
+    test=os.environ.get("NOTIFY_TEST")=="true"
+    if not(test or os.environ.get("EVENT_SCHEDULE")==DIGEST_CRON or os.environ.get("DIGEST")=="true"): return
+    s,wa,txt,html=notifier.build_digest(load("data/prices.json")["history"],load("data/fx.json")["history"],load("data/news.json")["items"],A,TODAY)
+    if test: s="[TEST] "+s; wa="[TEST]\n"+wa
+    deliver(s,wa,txt,html)
 
 def alerts():
     P=load("data/prices.json")["history"]; F=load("data/fx.json")["history"]; N=load("data/news.json")["items"]; A=[]
@@ -101,22 +120,31 @@ def alerts():
     for k,s in ST.items():
         if not s.get("ok",True): add(f"src{k}{TODAY}","high",f"مصدر متوقف ويحتاج تحديثاً: {s['name']}",f"Source needs update: {s['name']}",s["url"])
     cut=(dt.date.today()-dt.timedelta(days=2)).isoformat(); n=0
+    GLb={"egypt":"مصر","shipping":"ملاحة","zinc":"زنك","metals":"معادن"}
     for it in N:
-        lo=it["t"].lower()
-        if it["d"]<cut or n>=6 or not any(w in lo for w in RK): continue
-        n+=1; add("n"+hashlib.md5(it["t"].encode()).hexdigest()[:8],"high" if any(w in lo for w in EGW) else "watch",it["t"],it["t"],it["u"])
+        lo=it["t"].lower(); g=it.get("c"); rk=any(w in lo for w in RK)
+        if it["d"]<cut or n>=6 or not(rk or g=="egypt"): continue
+        lvl="high" if (g=="egypt" or (g in("shipping","zinc") and rk)) else "watch"
+        n+=1; add("n"+hashlib.md5(it["t"].encode()).hexdigest()[:8],lvl,(f"[{GLb[g]}] " if g in GLb else "")+it["t"],it["t"],it["u"])
     old=load("data/alerts.json"); sent={k:v for k,v in old.get("sent",{}).items() if v>=(dt.date.today()-dt.timedelta(days=14)).isoformat()}
     new=[a for a in A if a["k"] not in sent]
     for a in new: sent[a["k"]]=TODAY
     save("data/alerts.json",{"date":TODAY,"items":A,"sent":sent})
     if new: notify(new)
+    return A
 
-KEYS={"prices":["westmetall"],"news":["news_en","news_ar"],"fx":["fx"]}
-for f in (prices,news,fx):
-    try: f()
-    except Exception as e:
-        print("WARN",f.__name__,e)
-        for k in KEYS[f.__name__]: mark(k,False,str(e)[:140])
-save("data/status.json",{"sources":ST})
-try: alerts()
-except Exception as e: print("WARN alerts",e)
+def main():
+    KEYS={"prices":["westmetall"],"news":["news_en","news_ar"],"fx":["fx"]}
+    for f in (prices,news,fx):
+        try: f()
+        except Exception as e:
+            print("WARN",f.__name__,e)
+            for k in KEYS[f.__name__]: mark(k,False,str(e)[:140])
+    save("data/status.json",{"sources":ST})
+    A=[]
+    try: A=alerts()
+    except Exception as e: print("WARN alerts",e)
+    try: run_digest(A)
+    except Exception as e: print("WARN digest",e)
+
+if __name__=="__main__": main()

@@ -15,5 +15,19 @@ Price source: LME official prices via westmetall.com (check their terms of use).
 - USD/EGP from open.er-api.com (free; attribution: "Rates by Exchange Rate API").
 - Import calculator: you enter premium, freight, insurance, duty and VAT; nothing is assumed.
 
+## Email and WhatsApp notifications
+Recipient addresses, phone numbers and keys are **never stored in the repo** (it is public). Create them under Settings → Secrets and variables → Actions → New repository secret:
+
+| Secret | Meaning |
+|---|---|
+| `ALERT_EMAIL_TO` | recipient email |
+| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` | SMTP login (e.g. Gmail `smtp.gmail.com` / `465` with an App Password) |
+| `MAIL_FROM` | optional sender (defaults to `SMTP_USER`) |
+| `WA_TO` | WhatsApp number in international format, e.g. `+20XXXXXXXXXX` |
+| `CALLMEBOT_APIKEY` | key received from the CallMeBot bot (free, personal use) |
+
+- Daily digest (email + WhatsApp) with the 06:00 UTC run. Instant message only for new **high** alerts. Items without secrets are skipped silently.
+- Test: Actions → daily-update → Run workflow → tick "Send a TEST email + WhatsApp now".
+
 ## News classification
 `scripts/classify.py` decides each headline's group (zinc / other metals / Egypt / shipping), tags (China, Africa) and the bilingual "relevance to zinc" note. Edit its word lists to tune; items matching nothing are dropped. Headlines stay in their original language (no translation service is used).
