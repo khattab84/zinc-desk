@@ -102,3 +102,11 @@ def build_instant(items):
     e=H.escape
     htm='<html dir="rtl" lang="ar"><body style="background:#000;color:#F3F0EB;font-family:Tahoma,Arial,sans-serif;padding:20px"><h3 style="color:#C97B66">تنبيه Zinc Desk</h3>'+"".join(f'<div style="padding:8px 12px;margin:6px 0;background:#0E0D0A;border-right:4px solid #C97B66">{e(a["ar"])}'+(f' <a href="{e(a["u"])}" style="color:#C9A55A">↗</a>' if a.get("u") else "")+"</div>" for a in items)+(f'<p><a href="{e(site)}" style="color:#C9A55A">لوحة المتابعة ↗</a></p>' if site else "")+"</body></html>"
     return subject,wa,txt,htm
+
+def send_telegram(text):
+    import json
+    t,c=os.environ.get("TG_TOKEN","").strip(),os.environ.get("TG_CHAT","").strip()
+    if not(t and c): return None
+    base=os.environ.get("TG_URL","https://api.telegram.org")
+    r=urllib.request.Request(f"{base}/bot{t}/sendMessage",data=json.dumps({"chat_id":c,"text":text[:4000],"disable_web_page_preview":True}).encode(),headers={"Content-Type":"application/json",**UA})
+    urllib.request.urlopen(r,timeout=30).read(); return True

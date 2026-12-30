@@ -75,16 +75,12 @@ def notify(new):
     try:
         if repo and tok: post(f"https://api.github.com/repos/{repo}/issues",{"title":title,"body":f"@{own}\n\n{txt}\n\nhttps://{own}.github.io/{repo.split('/')[1]}/"},{"Authorization":"Bearer "+tok,"Accept":"application/vnd.github+json"})
     except Exception as e: print("WARN issue",e)
-    try:
-        t,c=os.environ.get("TG_TOKEN"),os.environ.get("TG_CHAT")
-        if t and c: post(f"https://api.telegram.org/bot{t}/sendMessage",{"chat_id":c,"text":title+"\n"+txt,"disable_web_page_preview":True})
-    except Exception as e: print("WARN telegram",e)
     try: instant(new)
     except Exception as e: print("WARN instant",e)
 
 DIGEST_CRON="0 6 * * *"
 def deliver(subject,wa,txt,html):
-    for name,fn in (("email",lambda:notifier.send_email(subject,txt,html)),("whatsapp",lambda:notifier.send_whatsapp(wa))):
+    for name,fn in (("email",lambda:notifier.send_email(subject,txt,html)),("whatsapp",lambda:notifier.send_whatsapp(wa)),("telegram",lambda:notifier.send_telegram(wa))):
         try:
             r=fn(); print(name,"->","not configured (skipped)" if r is None else "sent: "+(r if isinstance(r,str) else "ok"))
         except Exception as e: print("WARN",name,type(e).__name__,str(e)[:140])
