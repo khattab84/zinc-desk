@@ -1,19 +1,19 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "items": [
   {
-   "k": "hi2026-12-24",
+   "k": "hi2026-12-29",
    "lvl": "watch",
    "ar": "أعلى سعر نقدي في آخر 30 قراءة",
    "en": "Highest cash price of the last 30 readings",
    "u": ""
   },
   {
-   "k": "srcwestmetall2026-12-29",
-   "lvl": "high",
-   "ar": "مصدر متوقف ويحتاج تحديثاً: Westmetall (LME)",
-   "en": "Source needs update: Westmetall (LME)",
-   "u": "https://www.westmetall.com/en/markdaten.php"
+   "k": "na7181ae7",
+   "lvl": "watch",
+   "ar": "LME Squeeze Curbs Fail to Halt Aluminum Slide to 18-Month Low",
+   "en": "LME Squeeze Curbs Fail to Halt Aluminum Slide to 18-Month Low",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFhzZERkdnoxMDl1cmdKNXY4SjdiYUtpaF9jVXhpX2tfLUpQOWtXclNMbC03S3N1SFBPUDhraER3aHZfZkh3Rk1BRGlDcGNPWXZZakxXSzVWNC0tcHdMS1o4dzJGcHBaMng2WjdiS3hEZ0VlMF96UVJFd0ViUmhuNHhyb0tjLWtpcnRIT0w3NVRCbkdQZUhudHF3?oc=5"
   },
   {
    "k": "nb2519671",
@@ -23,13 +23,6 @@
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0pQRjI2SkN3eW94aGFkeE96RXZOTXdoZnFVSGswdVNCN0tmYjh1cmdWYWFQU3BzNHkxXzlUVWp3d19zOWVnY1ZCYXVWRHprWWNJUDl2c1V3YWk3aGplYjRzbS1KZktwcXVIa3BrMlhKLXE3OE5CWHhGRWpDMjJpQU84czU?oc=5"
   },
   {
-   "k": "n50138f47",
-   "lvl": "watch",
-   "ar": "How shipping lines turned global disruption into pricing power",
-   "en": "How shipping lines turned global disruption into pricing power",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVFA0SmZneDNEVGI2VTNvcERreFFoQ0RwWEdtZ2MwbWtXWTVXamE5emc4YUtCTDBBOGpYRGtSYlVvdHdQVFdZblBtYW14Zy03Vm9tY21KaTdBN3ZxQlExQ01XSmRVNkJvN3d6bzEtTGJ2RVBJa3VNdll2aTF2TnlGMV94NXZ6WmJ6bzlRWUFwaTY?oc=5"
-  },
-  {
    "k": "n75d2aa4f",
    "lvl": "watch",
    "ar": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
@@ -37,18 +30,11 @@
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
   },
   {
-   "k": "n625bc44f",
-   "lvl": "high",
-   "ar": "قناة السويس تفاجئ شركات الشحن.. زيادة رسوم عبور 12 فئة من السفن حتى 10%",
-   "en": "قناة السويس تفاجئ شركات الشحن.. زيادة رسوم عبور 12 فئة من السفن حتى 10%",
-   "u": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOU05UZk04b3FveWVkTEZHbkl2ZnJraTBaYk9qMGg2R05MRFFObzlqRHEyLWJ0cHBkbFdaUVRfUDNYQm9tVG1MWG5kcmt6UVBBd0hDQWMwN3VhMGduOW03WEpCcDEtaHVQWHoxeGZfTEhQU3E1NkhEWmc3MUhNakJuWUFYbU1KR3Y3emEzOURTS2JkZjhIcG55RGdyOTdlWGFJa3djTmYwX21FWE5ORGdaVkNBYjdnQ29pVVVoWEhRd3c3MUNpSW5aY05TVGltNlJycHVmc3I2T25KQmhlbjZQM2xHbmJ6T2o3VHdoUW9qNVhSZ3hDcHNEZkc3R0NTbTNlTlBhZDRjQlBEU0ZlR2hRV2dEcXQ1TlhGNkt3eHhjMk1wd1VvVXB2ZHp5Szg4XzBnNWphMDlxMkZBeVVHVjFReU8xMXBON3V6bkRxU1NQOFZhcWZpR2l5dktyZ1FKYVdBYTFXcHRUME9OYWtQWnVpMlN3WW9WR19uWGNteXFDSE5yMTNhTEVmMVVfanN2ZVVuWFA1VklZMHoxR181TjZDWFFBYXFSWXZ0aXBvV05pRnZFVUtNbjM3VDhlQ2xSNnR6S2dNR1VreTZHMks2MU51QkFhell6RjRrVFBxQzdzLXhweXVSQ2hldHJ5T01idnJXeFFlRTlyWW0?oc=5"
-  },
-  {
-   "k": "nfa3ee6c1",
-   "lvl": "high",
-   "ar": "مع محاولات استعادة حركة الملاحة.. قناة السويس ترفع رسومها على 12 فئة من السفن اخر الاخبار",
-   "en": "مع محاولات استعادة حركة الملاحة.. قناة السويس ترفع رسومها على 12 فئة من السفن اخر الاخبار",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ySW5TaGFkRlRTSmNyTlU4LURqQXhkOHZGTnRjZVJVMW1SNFdQaU9OQ0tQYTFuUU5YOGoyRmc0c1dOZ29jTXkzNHRpRllFRmttbGc?oc=5"
+   "k": "n50138f47",
+   "lvl": "watch",
+   "ar": "How shipping lines turned global disruption into pricing power",
+   "en": "How shipping lines turned global disruption into pricing power",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVFA0SmZneDNEVGI2VTNvcERreFFoQ0RwWEdtZ2MwbWtXWTVXamE5emc4YUtCTDBBOGpYRGtSYlVvdHdQVFdZblBtYW14Zy03Vm9tY21KaTdBN3ZxQlExQ01XSmRVNkJvN3d6bzEtTGJ2RVBJa3VNdll2aTF2TnlGMV94NXZ6WmJ6bzlRWUFwaTY?oc=5"
   }
  ],
  "sent": {
@@ -60,6 +46,8 @@
   "srcnews_en2026-12-29": "2026-12-29",
   "srcwestmetall2026-12-29": "2026-12-29",
   "nb2519671": "2026-12-29",
-  "n50138f47": "2026-12-29"
+  "n50138f47": "2026-12-29",
+  "hi2026-12-29": "2026-12-30",
+  "na7181ae7": "2026-12-30"
  }
 }
