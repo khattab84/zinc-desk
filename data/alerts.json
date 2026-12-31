@@ -1,12 +1,12 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "items": [
   {
-   "k": "hi2026-12-29",
+   "k": "n1010d5ec",
    "lvl": "watch",
-   "ar": "أعلى سعر نقدي في آخر 30 قراءة",
-   "en": "Highest cash price of the last 30 readings",
-   "u": ""
+   "ar": "[معادن] Copper surges over 9% on Trump tariffs, wiping out annual losses",
+   "en": "Copper surges over 9% on Trump tariffs, wiping out annual losses",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00ME1aSmNFQkI3cEJ4WDNFbVBoVmdybFpMMHhyRlZBQm1aRmtfTFpZNXN3SmNzbUhTc1dhdUFTNDRwR3dvZk9BY1Jxb0dpVHF2eURyWUR30gFWQVVfeXFMTTQwTVpKY0VCQjdwQnhYM0VtUGhWZ3JsWkwweHJGVkFCbVpGa19MWlk1c3dKY3NtSFNzV2F1QVM0NHBHd29mT0FjUnFvR2lUcXZ5RHJZRHc?oc=5"
   },
   {
    "k": "na7181ae7",
@@ -21,13 +21,6 @@
    "ar": "[معادن] Beyond LME aluminium prices, Europe’s aluminium premium keeps contradicting: $135/t duty-paid vs duty-unpaid gap is failing to unlock bonded metal",
    "en": "Beyond LME aluminium prices, Europe’s aluminium premium keeps contradicting: $135/t duty-paid vs duty-unpaid gap is failing to unlock bonded metal",
    "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQM3VubmFOVkhwaGE2RkdWZTR1NnV5TTBkWHU5dmsza3N6SVVUbFduNUJBcGhzRFZoVW92NWZxNzU3YkN4VmtRRmtoMVJmMTR3QnM2ZVVxVXBPT2lvVnFON1c5alZJREtjY2JKME80M3FQZFMzTXJuMG9CYVVkTUtrWjlVd1M2dzlQdHhkUEhaWWl1OUNfRDNqUjh1V2lUUWZHMG5xV2RSRkhyYnFfRlRBMExubWxvRERGTlViSVhBeWhpSUhKTU9wYWZlMEQtMllocFZFcE1DSjBpQ0lycW1tMkN5TXltNndMcWhIc1poRFhWaUl4LURqZnBHTlVsWkFkb3VpYXJMZHRoWU0?oc=5"
-  },
-  {
-   "k": "nb2519671",
-   "lvl": "watch",
-   "ar": "[معادن] Copper falls as US dollar stays high after Cuba strikes",
-   "en": "Copper falls as US dollar stays high after Cuba strikes",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0pQRjI2SkN3eW94aGFkeE96RXZOTXdoZnFVSGswdVNCN0tmYjh1cmdWYWFQU3BzNHkxXzlUVWp3d19zOWVnY1ZCYXVWRHprWWNJUDl2c1V3YWk3aGplYjRzbS1KZktwcXVIa3BrMlhKLXE3OE5CWHhGRWpDMjJpQU84czU?oc=5"
   },
   {
    "k": "n75d2aa4f",
@@ -56,6 +49,7 @@
   "n50138f47": "2026-12-29",
   "hi2026-12-29": "2026-12-30",
   "na7181ae7": "2026-12-30",
-  "n6c844e8f": "2026-12-30"
+  "n6c844e8f": "2026-12-30",
+  "n1010d5ec": "2026-12-31"
  }
 }

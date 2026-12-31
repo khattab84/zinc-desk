@@ -1,17 +1,97 @@
 {
- "updated": "2026-12-30 18:41 UTC",
+ "updated": "2026-12-31 06:58 UTC",
  "items": [
   {
-   "t": "Op-Ed: A year of thrills and spills leaves LME metals floored",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYlFjMUcxMllnT3IwUVZxTS1FWlBDbkpBeTc0dWU5T2V1WGNxVWE5V0NrUy05TDNDaFQ2NUpYeHJDZ3pPNFNHUzcxMGo0NnJYcm1fTWdtMVRHMDN1bUx3dUxGWnpjTndMZGJNSnRwb2NtdlJncHUweTBKOGpqNU1QMVkxb1RmZUN6QVJOamVjT0VFUQ?oc=5",
-   "s": "Mining.com",
-   "d": "2026-12-30",
+   "t": "Crude oil falls 5 days; base metals mostly decline, LME aluminum and tin lead losses; gold and silver drop.",
+   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMzFjWkJWOVBOMXZrQ1pqVXlLY3pTSTY1ZUV5UVJGTi05RDI0NU5EbjdTdjM5Y0xjNndUQlZoSTNSQUw2RlVNbmN1YU1VT2RicldHSDd2QTRfaWlaeDFNUmdrbGhfTWhQUHh6NS1fanB1Tnc1cU1GaGdEM19Bd2VRaE9BQmZaeGtLT09IQ2MyWllJRzkwaF9SM3poUlJvZXUwS1ZISnYta3NyakdEZnoyVnBzMTk3MXRvU1pCcHZXQno4ek5pOFkzVUM4SWRJUzJOTVBSV3FzNjFrNDVqTlpGQ3VObFlrOG9rWGlIRjkyUUc3djVkMXBZTmpMZXp2dTQ4SW5GZzl1N0lYZw?oc=5",
+   "s": "Shanghai Metals Market",
+   "d": "2026-12-31",
    "l": "en",
    "c": "metals",
    "tg": [],
    "n": {
-    "ar": "اتجاه المعادن الأساسية ككل يؤثر على شهية المستثمرين وسعر الزنك.",
-    "en": "The base-metals complex as a whole shapes investor appetite and the zinc price."
+    "ar": "معدن أساسي في LME يتأثر بنفس عوامل الطاقة والدولار والصين، وقد ينعكس على معنويات سوق الزنك.",
+    "en": "An LME base metal driven by the same energy, dollar and China factors; it can colour zinc sentiment."
+   }
+  },
+  {
+   "t": "Zinc Slips On Weak Chinese Demand, But Tight Ore Supply Limits Further Losses By Kedia Advisory",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM29WNjd6UXBNLU5BdEJ4X0htN3pDZEhoS1NKaVRkMWNXOWxya0loU0h1b3d0RHVEemdIWmlsVkE5RGYxajBmeFpCTEdEZlF0V0p0eXhEOU9maGV6bWQyMGkwSng5Vk56MlVIS0pDZE94RFZFemI1RTl6ZTU2R0JmOTBMaDNXZno1NHVlZjFxTnF2VUhjZDkwQUxKY0Z4ZDV5VG1JVGZkeUcxdFFIdzc3aXZHRzZUakpWSkNCamJyWHFEc01RUkpmVG8yaw?oc=5",
+   "s": "Investing.com India",
+   "d": "2026-12-31",
+   "l": "en",
+   "c": "zinc",
+   "tg": [
+    "china"
+   ],
+   "n": {
+    "ar": "الصين أكبر مستهلك ومنتج للزنك، وسياساتها وصادراتها تحرك السوق العالمي.",
+    "en": "China is the largest zinc consumer and producer; its policy and exports move the global market."
+   }
+  },
+  {
+   "t": "Aluminum prices fell to their lowest level in 18 months.",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CYkZCNFpQZVJjOGE5dmU2TUVxdkM1Zl85MDltRjAzQWRya2pjWTQ3YVJQb1dWQmhDSmk3YnJzRDU0d1RNR2JuV1ZoYjlMenFhZnB1Z0R0NDBzTVRQOWhJMlYwa0hSdW96S1VCM2JNRS1yQmt3ZnUzX2NieDBsMk0?oc=5",
+   "s": "Vietnam.vn",
+   "d": "2026-12-31",
+   "l": "en",
+   "c": "metals",
+   "tg": [],
+   "n": {
+    "ar": "معدن أساسي في LME يتأثر بنفس عوامل الطاقة والدولار والصين، وقد ينعكس على معنويات سوق الزنك.",
+    "en": "An LME base metal driven by the same energy, dollar and China factors; it can colour zinc sentiment."
+   }
+  },
+  {
+   "t": "Copper surges over 9% on Trump tariffs, wiping out annual losses",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00ME1aSmNFQkI3cEJ4WDNFbVBoVmdybFpMMHhyRlZBQm1aRmtfTFpZNXN3SmNzbUhTc1dhdUFTNDRwR3dvZk9BY1Jxb0dpVHF2eURyWUR30gFWQVVfeXFMTTQwTVpKY0VCQjdwQnhYM0VtUGhWZ3JsWkwweHJGVkFCbVpGa19MWlk1c3dKY3NtSFNzV2F1QVM0NHBHd29mT0FjUnFvR2lUcXZ5RHJZRHc?oc=5",
+   "s": "Business Recorder",
+   "d": "2026-12-31",
+   "l": "en",
+   "c": "metals",
+   "tg": [],
+   "n": {
+    "ar": "النحاس مؤشر للطلب الصناعي والصين، ويتحرك غالباً مع الزنك ضمن المعادن الأساسية في LME.",
+    "en": "Copper is a gauge of industrial and Chinese demand and often moves with zinc among LME base metals."
+   }
+  },
+  {
+   "t": "Red hot! NIFTY Metal index surges 2.8%; Vedanta jumps 6%, Hindustan Copper up 11% — what you need to know",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWGY2LUpPV01YcjU1RnBROGNBVzZ3MTZjckZBYjJqQ0dtMUxwQkVmekN5OUFOWGhXQmpNeHZueGN5d293NHNGSHQ2emVJcFBqSmRfWGh6ZkpkaTdHVmE0OEFLMG9nNllBNWpEeklzRmR2UmpkdmlDa1dzcnM0WS14LWhUZnV6VUJZWGtBWFBiUVM3dVZJQUltWGN5Szc4QmwzQWYwbl9VdW5ZZXVsUDJBbmZXNk9qUEszNVJGQVNMcFBOdk5EZXdEZ0IzRHVTZUQ1UnRldnJvUnRfX241c3VINXozV1ZERlV6VTRMYw?oc=5",
+   "s": "Upstox",
+   "d": "2026-12-31",
+   "l": "en",
+   "c": "metals",
+   "tg": [],
+   "n": {
+    "ar": "النحاس مؤشر للطلب الصناعي والصين، ويتحرك غالباً مع الزنك ضمن المعادن الأساسية في LME.",
+    "en": "Copper is a gauge of industrial and Chinese demand and often moves with zinc among LME base metals."
+   }
+  },
+  {
+   "t": "Hormuz, Ukraine and India's demand put $100 oil back on the table",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQdGJ0dHBIRFJZN2h6aE5DbGtUMlhlRUZDZkF4YS1pZzVvclRlV19qY2ZQa0V4TmVCUWhtRVBtYjZ2WmpmRTBUT25YVWtCUTc5Wkt1Wk85RQ?oc=5",
+   "s": "AzerNews",
+   "d": "2026-12-31",
+   "l": "en",
+   "c": "shipping",
+   "tg": [],
+   "n": {
+    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
+    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
+   }
+  },
+  {
+   "t": "Zinc Miners Collect $179 a Ton From Smelters as LME Stocks Fall",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNamtyZVVxSm05SlFIZEU1XzVFSzQ3emd2M3g2YXI5Zlctel9XelotNUtPdjhMQUlfTDY4b2EyQkV0dzZmN0RTT2xhYk9peW9SUDVKRTdSWUNrNXFGNGJza1Q3R0ZhVXlsd0Q5OWtlcVJEM0Jaa0FDbGJxZGFFdEJNbmdwZnVnVVQzOFNPMDZtbDV2VWkwZVI1QS01eUhtQQ?oc=5",
+   "s": "Crux Investor",
+   "d": "2026-12-30",
+   "l": "en",
+   "c": "zinc",
+   "tg": [],
+   "n": {
+    "ar": "المصاهر ورسوم المعالجة تعكس شح المركزات وتؤثر على المعروض من الزنك المكرر.",
+    "en": "Smelters and treatment charges reflect concentrate tightness and refined zinc supply."
    }
   },
   {
@@ -58,19 +138,6 @@
    }
   },
   {
-   "t": "Aluminum price carves out fresh lows after Middle East smelter returns",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3VCelU3LUF1LUFKREdWaDhOY3pDRVFMclY3WVc0N3hsWnpfeDVWYUZ2OGVmbjV2bHFRbE1RTnJBRFFkT1Rlc215N2h3cDVhcEQwTW1VekpkbmFlaVhMZFhoajMwSDg3dEVEUC03YkxzZDJJTGFSTzI5N0g2Z2duUjhpdWJOT2lmczl0UmZKUlhzWG5OM3hjSlFBdWM4Yms?oc=5",
-   "s": "Mining.com",
-   "d": "2026-12-30",
-   "l": "en",
-   "c": "metals",
-   "tg": [],
-   "n": {
-    "ar": "معدن أساسي في LME يتأثر بنفس عوامل الطاقة والدولار والصين، وقد ينعكس على معنويات سوق الزنك.",
-    "en": "An LME base metal driven by the same energy, dollar and China factors; it can colour zinc sentiment."
-   }
-  },
-  {
    "t": "[SMM Nickel Midday Review] On December 30, SHFE nickel tested the bottom at 107,980 yuan before staging a V-shaped recovery, as a strong US dollar and falling costs combined to push LME nickel to a more than one-year low.",
    "u": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOUW54SW5CS3d3ZnpmY3hRZG84VW10T3I0VEF6U1VEeE5TMTdBa0xOODhEUDJIdWJram1kWTBVTXV3dG0yUEM3aTNTaTZRS2pnSWViU1BOdDE3RlczdjJ6QlRfd3RoS0RRQV92a3VtUng4VmZTc1FaTUh1RDZFZW1jakpCdGpEMy1BWGRHT2FZUXpJeklUazVvVG5PanJPaUF2N29RLVhLS2dlUU9nWnVPVEdBVnBUS0VtMWhTa3czbEROSlRrM3JkWGhRbndVaGxXLXFNZm5vVk12b2Nqb2hqN04xZkI2NmRYN1J4dHExMDNVWTFxX3ZUbFJaRXo3NE15Q0NweVN2WXRRbnZiUXlqNktWV3RHVWg5UGFUVGFmSnBkUFU0RXo4N0FxNEF4Q2xBLTczUUd6WmtrelY0RWUzMmU5ZmxVTHJUM0d5ZFgwU0dNWVhmbTYzamROSmdVaU9MSmx3ZEpkTkpDM2oyTm92U25DWkFoa0Y4T3VjOXZaeHVWT2R4OTRDalJOT3c0dG1KSmMwTEdCaTA1TVVyR2Nr?oc=5",
    "s": "Shanghai Metals Market",
@@ -86,6 +153,21 @@
    }
   },
   {
+   "t": "[SMM Analysis] India Japanese copper cathode premiums hold steady; domestic price hikes support firm 2027 outlook",
+   "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNanpTNTBRNzJJZnVIUE0xQ3hjcHVDaGNxOFVJeE42eFFja2tOaVRQVnVNR2ZRa2FQLWoyaDJ5a2ZkTEc4WGNudmNfVy1ZdlJlQ19ISnpGUjR1QWdSVERaeEhsaUt5eWNwWVFZM2JlbS1wbk9kdzBobmVCdkY0clhOY1RsbVh3Wml5NEtDcFJDaUhha25xVWJXVS13enpEcXFrWGFmdFRjbV9qb1laV0VuMXI0UXltWlcwVWN4ZnJJb3B1RHROVFpyZGdEZHItNElWVjROMlpMb3RmRWIxX0JFX2J0NnFKblE3UnREa2VFZUVNOENKTUdwNFA5LTNySWk3UTE0S1NLWC1zY3NDRVpJM3M4VQ?oc=5",
+   "s": "Shanghai Metals Market",
+   "d": "2026-12-30",
+   "l": "en",
+   "c": "metals",
+   "tg": [
+    "china"
+   ],
+   "n": {
+    "ar": "النحاس مؤشر للطلب الصناعي والصين، ويتحرك غالباً مع الزنك ضمن المعادن الأساسية في LME.",
+    "en": "Copper is a gauge of industrial and Chinese demand and often moves with zinc among LME base metals."
+   }
+  },
+  {
    "t": "Aluminium hits 18-month low as LME squeeze unwinds, supply outlook improves",
    "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zZHl3dWtfOHZKSmthdi1rdVgwT1pBSXNscFQ5emlDSmpxcEkweGJ1SHgyMjc5Mjk1YWVYMExyVzhSa2VyN2NuVy14MzA1VFJr0gFWQVVfeXFMTjJWWXhYOFdVZVZRYVg3X1VTckFHNW9WakdRU19WX2NjdDNpWGR6M3cyR0pNb3h1aThqZ2RScXhIZmJPaFZMZ0J2VHk0dXBlSE5PVmgzTWc?oc=5",
    "s": "Business Recorder",
@@ -96,6 +178,19 @@
    "n": {
     "ar": "معدن أساسي في LME يتأثر بنفس عوامل الطاقة والدولار والصين، وقد ينعكس على معنويات سوق الزنك.",
     "en": "An LME base metal driven by the same energy, dollar and China factors; it can colour zinc sentiment."
+   }
+  },
+  {
+   "t": "Jindal Stainless supplies 50 tonnes of steel for NHAI’s first stainless steel foot overbridge",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZE9jaTNtWmtWRTU0LVBlUmpfQzdRUm9GTzBCdTAxLV9LZjdEMnlab1hZV041Ry16UUVJX3hBU0F6T2ZRZ3cwR3VFT1NwSHBydVVVTXZPT0ZVbDd2ZjFEYlQySjc3dzh1U1dxS2JUZDRLaVRkQk1rQnVGbXJwdW1uRlBVa2k3RTQwLXM4UHlnUnpRMlNOR0RoUmFTLXp3M2FWdEhnc3J5VDFUSlQzNHhhU0NxazA4ZU11WkhneS1IVHpVX3JKYVFCVkRwdUtxYzZLVUpiaFpGNTNRX3NwVjZOa3FMVG5VS2lob040WkhlQnNZTUJ0WHVFcWFhTdIBgAJBVV95cUxOenVETGctNi1LTHY4Y2o3TmxscHg5cl9iMGRTcXlQSm96SkhlLUJYSHN3MXNPZy1saDRfY21KNXJiNTBha05faWxNU0RvT25QTEpVXzNkdFh5WjMycEVMZlAxOHZkMURHdEEtRk1ua1I1OGY0bGZHbUJkZHZnN19vaW9FZnBoOUtOa2pTTzU2NmhyX3JKRTh0Mk9SQk5sUm8wRGpLZUp6cWF6c2pCOW1rcnFxb2NCTWVaWXFIWUxHcmh4ZFpDSWNDZ0ttSmhtYWFEdF9aUEM2X2lBYVVFSWEzWnhuWjJaWmVleEllM1R3TWw5YjlZTTQyd2xTRG1yUXVk?oc=5",
+   "s": "ET Manufacturing",
+   "d": "2026-12-30",
+   "l": "en",
+   "c": "metals",
+   "tg": [],
+   "n": {
+    "ar": "الفولاذ المجلفن من أهم استخدامات الزنك، فتحرّك أسعار الصلب وإنتاجه الطلب على الزنك.",
+    "en": "Galvanized steel is one of zinc's main uses, so steel prices and output move zinc demand."
    }
   },
   {
@@ -117,6 +212,32 @@
    "t": "Aluminum Falls to 18-Month Low on Supply Hopes",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQczE1aUg3dW5nd1RvTS1IZDRuVEM5clZGc2I1SHI2aFZWeDNBdU96V0tZRWVDalh5aVcwTmVPMWowbWJ0azFFNDdoVmw5UnotUXVpZEdyakhfckE5dzZLQTkwMktPUU5HV0gyOENGX2kzYjBfQjNXWWFhdHFFeHNFZWRuYzBNNm1ZaTl4cUxtTQ?oc=5",
    "s": "Briefs Finance",
+   "d": "2026-12-30",
+   "l": "en",
+   "c": "metals",
+   "tg": [],
+   "n": {
+    "ar": "معدن أساسي في LME يتأثر بنفس عوامل الطاقة والدولار والصين، وقد ينعكس على معنويات سوق الزنك.",
+    "en": "An LME base metal driven by the same energy, dollar and China factors; it can colour zinc sentiment."
+   }
+  },
+  {
+   "t": "Aluminum Hits 18-Month Low as Supply Glut Looms, Worst-Performing Base Metal of 2026",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxYVhsdDdjZ3BqTlpxNUdZbldEUDZoLXJkY2std3J0aXZRc0hDYndrTGNscHZudGdBWUhrQ01SN2tvYlBNb1NTaHJ4LXY5QWhPaWZ5bXprQmoxVndOVHVidGNKZ1k4SzJRc1BqNmExOWt4X250enc?oc=5",
+   "s": "BigGo Finance",
+   "d": "2026-12-30",
+   "l": "en",
+   "c": "metals",
+   "tg": [],
+   "n": {
+    "ar": "معدن أساسي في LME يتأثر بنفس عوامل الطاقة والدولار والصين، وقد ينعكس على معنويات سوق الزنك.",
+    "en": "An LME base metal driven by the same energy, dollar and China factors; it can colour zinc sentiment."
+   }
+  },
+  {
+   "t": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWJGNUF5MzNqbFEwWVozZVZwRkZFUjRyendFWlhUcVFRekJ1VkVFMHVCZWUwOE1JOVg1V2VnR2E4WlRiU3VFQTV5c2piVjFGQnUxbUVHeXpSOFNncDFJUWI1NnJ1MzlCQlpJd3htbGE1RVhDYlFvZk1KVEJfdjJ6MWJ2LW1mcEY5QzZnbWFuYzFqYnBzOEw2d1FVVlpPMmtCaDJHUl9HUDQ0MXFPa2drVtIBtgFBVV95cUxNYy1ma284ekljckstckJwX1g5aEVuM1FoZjRNeGpub283WDl4bWc3d3JzQUwzQTlYVUltYXJtWlBSVkJKTU91MFpHMjNCQkNjYkRiOXJtRHRvX2J5RUZISW1KTi1FTGhSNWE4ajJnZ2Z1Mmc1dGp2R3JIcGZrRG5sTjljZUR6Nl9uZG0zejdGQ0NsRV9NNlV2OFM3a3VDYWRVS1FTbU4tYTlqR1F5MThEM0xTa0NfZw?oc=5",
+   "s": "Livemint",
    "d": "2026-12-30",
    "l": "en",
    "c": "metals",
@@ -192,22 +313,35 @@
    }
   },
   {
-   "t": "Aluminium Slides After LME Spread Intervention Resets the Premium for Nearby Metal",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY19wYVQtV240c3BTbmo1UkxDOV9yRnByckFwSGJIUmtVLVBlVXhhcHl1TjI2X05rcmRQUWZRRXZtSDFDZi1yS3FnVlNkaE5GalRKQTFtRzVmUC1sRzFQSDhfQ0l2LVpFSVNyRWhqNnpDc2FFckRjOTZXZ0ZPWTFwc3VHaXRyWDJ3YWJpSGV0SG5QZ1ozWDE0cGVHRERkeDVibDhCSVdRNFpMWG1ybjM2em15Rm9UdHlRRldz?oc=5",
-   "s": "kalkine.ca",
+   "t": "10 Things We’re Watching in Maritime Heading Into 2027",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUhXbkI2OVZndjhia3pCOHFaMUhNaldNYkdSdkNRM0tWQU15TmZuWnZGUE50d0hyS2xEVlRKNnE1MnhiUnZtamF5Z3ZHbVh5S0I3TzJYVzRrYURJZllHOEhFSi1DcVd1OVNtNThvVHdlQWJRTEszQ2ZiYmNEdXRxQQ?oc=5",
+   "s": "gCaptain",
    "d": "2026-12-30",
    "l": "en",
-   "c": "metals",
+   "c": "shipping",
    "tg": [],
    "n": {
-    "ar": "معدن أساسي في LME يتأثر بنفس عوامل الطاقة والدولار والصين، وقد ينعكس على معنويات سوق الزنك.",
-    "en": "An LME base metal driven by the same energy, dollar and China factors; it can colour zinc sentiment."
+    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
+    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
    }
   },
   {
-   "t": "COMMODITIES 2027: From Hormuz to Houston, embedded volatility shapes dirty tanker freight",
-   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY29hM0Y1U0ttUEZaTzJEeXJHTzE4WU4xNG9MZW9XS3RLTHNWVU5NM08yTE1oSFo3M2wxNjNpeVZvX3FSa3dMNF9MNllfbGJpQk9MRG9Wc0N1dkxJbl9lNVo2MnlhT2dXS3BwbFlMeWZjTks5Y1Y3clZuMW5nSmM1YUhIdndIbzlfZ3hyR3ByQ3FMRVpsTlRDdVM3dnNoU2g3bDJDc3l0Z2FybjhUeXpuamR1R243dVRXNDhxM2hCNVZfcjBYZ3NTRGU0Zm9Rd0oxbkRBQkpRUWpnanFzSmlLMElwd1pSQUdLSVFsMjBLQjFwdkhsMG9B?oc=5",
-   "s": "S&P Global",
+   "t": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5",
+   "s": "EnergyNow.com",
+   "d": "2026-12-30",
+   "l": "en",
+   "c": "shipping",
+   "tg": [],
+   "n": {
+    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
+    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
+   }
+  },
+  {
+   "t": "From Hormuz To Houston, Embedded Volatility Shapes Dirty Tanker Freight",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUmgtRTZ6eUptSXRFYVBsQjRLdjNScTYtUF9iMzZ6SkdfWXlmXzZrZ1g2amRCSzItb21rdFI2aUN0NGExQzhIZm1jZzJBZ3FxVy1DY3pQXzhzZTEyOUpXVGNKR1BYNWdNeDRqdFlwWlgxaVlHdEtGLVJOZnlmY1BRNDR2YU03d3FOelVFaVVwMWx5NXEwM25Ma2VkWjlBWXFqRmlaNUNrNFNaZEF0?oc=5",
+   "s": "Hellenic Shipping News",
    "d": "2026-12-30",
    "l": "en",
    "c": "shipping",
@@ -231,9 +365,61 @@
    }
   },
   {
+   "t": "INSIGHT: Why is the Bab el-Mandeb Strait so Important?",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYU5uY0N0N1Z3XzlndVJXcXFraFhRY3pieFJFX0I5NlJqMnQxdDRETzN5ZkVQb18yamxhU1E3N0pHalVOMG50dWJpNGFtMnMzUkk3ZkNLMmczMGppSDZGcEZxUGlnWXFMTUJ0Zy1kR0RvM1Z3Wks1aUZKY2hzaGtrZw?oc=5",
+   "s": "EnergyNow.com",
+   "d": "2026-12-30",
+   "l": "en",
+   "c": "shipping",
+   "tg": [],
+   "n": {
+    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
+    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
+   }
+  },
+  {
    "t": "من النفط إلى الغذاء.. كيف هددت أزمات الملاحة إمدادات العالم؟",
    "u": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNUTN2NlRJR2wySnFUMVdVemhZcFRpNjJKYXIxZVhJQ0t1UHpFMjdsUjZZajA3TTh6ZW9GaDZzNFdEaGpaVFhmclVKbkNqQy1PcThseDgtemlkOUpyWlFlWTJhYVBuX255RmJGRXJQb3JiNC00TUw2X2h6UGhmV0xkUjdaUFYwclEtOEVVVnRvNzdtTm1UaVl3Z1p0cHZieFRQalV3ZTFWMWd5N1I2RlBXVjhIdFJJZ1pkUkRjQWFGQ0x2UDNhRTZZUnItTzFHMmFQQnBPX3FtOUlvWThtU3kzUFpoc2lKQ01LM2FxaW11dmZfa2Zod1REWVE4YzZ6LUxJbXBmRnpMYUhOay1mMnRvN1hqczAzWU53OUNrVjY2WWpHWjRuVmF4dUdpZ3BoR0IxY09SYnlSOFFUcGlaS2c?oc=5",
    "s": "شبكة رؤية الإخبارية",
+   "d": "2026-12-30",
+   "l": "ar",
+   "c": "shipping",
+   "tg": [],
+   "n": {
+    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
+    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
+   }
+  },
+  {
+   "t": "الرئيس السيسي يوجه بتنويع مصادر دخل قناة السويس وتعظيم عوائد الترسانات البحرية | أموال الغد",
+   "u": "https://news.google.com/rss/articles/CBMiyAVBVV95cUxNT1BCNTBHOU5sRFFPdkVZNm81WGhUWVJJSjRnb1JMbW1aR0ZvM0xkSlFwU2NSc3Z3dVlsQzhITVQxUTZVdHowTGo3NTZiSEdleWNGb0VLMV9iclc0TWVfZkNSTnVtbUtWRVlIMDJzOHBmLU96bFNwYW13TW9IOFZ6a052T1F5MllvZzNSclRzRHRxMkNNQ3MycEUwRXV1OTFoZy1WRHhtSEM0dXVscFFRb0tDc2hRWUhyWWhfWWtOV2J6eWlwWjktdVh3Z1d4WjY0MDIyRFNCNUh5dUstemR1ZXpYcWNqZEQ4MnNmOHhIRFdiQmpoLXN0ZGRSNTBmdjI2WWpQdENVZ3BVZFZLdWtCTkl4SXNCZWtzMDJwdE1MUzNWbGppWWVWVUI3RE4yMGY4YmZwUjRGNE5YanMzNVpvb3RSRnNnaG5tVURuS1FqdUliMUdwbHh5UXRFUmFIZWZtN0FvRDJjX2o1UGVCRHEyczlrdmhxM2RDLXZOTGNNMGZEbjlrZFdLY2F5aEZxRWdEQk00MjFjVGtuNlFTSlFLdFZsb2JzMEk1Ylh0T1g2RXFmR3VQcllSZkliV3lGWmthc0tjbmwyamVpX1VKbXBfZENXM1FmM3NKcnVfdk9PVmxFYVRhbE01ZjhqMjlkMFJXdV95SmVzVXJvRFp4OVl0SHJ1bng1MDA4Z3BMT0ZoSUM1aW94ek9kYXBlZG92cjhkMmRrQTRIR1FmRlZrVzdTRlk0a1BsQ2hNTWRqcEtJWlBYRldjX0dmWlpYREpTRDZ6emEyWWVzUGthVGhHSVU3aHFzMWZGd1BEOVRHbzdDNG9xQUdpZzZyWkNTQU5fWHdjQ25Mcnd0VDN5UG9ybXJrbHJiXzNYRzVKU25qNk51NlBjZGxSaVllakRCZWJ2SUI1T2M2M0VPN3JZek1sLXg0UUdoSXBXTjZW?oc=5",
+   "s": "اخبارك نت",
+   "d": "2026-12-30",
+   "l": "ar",
+   "c": "shipping",
+   "tg": [],
+   "n": {
+    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
+    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
+   }
+  },
+  {
+   "t": "رويترز: الحوثيون يهددون شركات الشحن باستهداف السفن المتعاملة مع الموانئ السعودية",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zSE1nc0M1eDh3QmNNSy1oREJnN1Y4enh0emJscC1UN3JWeTRTQndScndmbDB1bzBBbWJ4dzJuNU55cGNlRXpEWURTZjdTWlU?oc=5",
+   "s": "الساحل الغربي",
+   "d": "2026-12-30",
+   "l": "ar",
+   "c": "shipping",
+   "tg": [],
+   "n": {
+    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
+    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
+   }
+  },
+  {
+   "t": "مليار ونصف دولار سنوياً.. دراسة تكشف فاتورة الهجمات الحوثية على الاقتصاد اليمني",
+   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5mSjJ0anVqOGZrLU9XeUpZa1lGa0I5TmRtbm4tWThmOXRXZHJERC1ITk1yVnNPT2w0aUxNM1lMbEw?oc=5",
+   "s": "عدن نيوز",
    "d": "2026-12-30",
    "l": "ar",
    "c": "shipping",
@@ -270,60 +456,6 @@
    }
   },
   {
-   "t": "Aluminum price hits 18-month low as squeeze fades, surplus looms",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejVPazJZRGVNTndDcXdxaTdWTEVkY3paYURJQ3hEdkdkTTlkT0IzMUV4bW9oajdoRmlETGtWLTA5a1N5SHlZOHZXa0VvQWd3c19XQ0RPWDVkYmtYdkdiV3VOejZncVdmdXdTUlJxeEZuVC1OaFZfdUpYTnU4UWsxUG5QLWV5dWhqRTBmazd3WldfdlVzZXc?oc=5",
-   "s": "Mining.com",
-   "d": "2026-12-29",
-   "l": "en",
-   "c": "metals",
-   "tg": [],
-   "n": {
-    "ar": "معدن أساسي في LME يتأثر بنفس عوامل الطاقة والدولار والصين، وقد ينعكس على معنويات سوق الزنك.",
-    "en": "An LME base metal driven by the same energy, dollar and China factors; it can colour zinc sentiment."
-   }
-  },
-  {
-   "t": "Xuanwei Honghao Metal Invites You to SMM LZE 2027 (22nd) Lead & Zinc Conference and Industry Expo",
-   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPckdRaWZVZmV2NVV5a05GQ2dLMm5mWUpYR1BkUnlfNkVjeDdxTzhnaG53WElUM3VQQVc4TFJHcFlkR1pGODN5VXhEdmVZWVlyalc5UEx2bWFYajFvc19reFAyR3VuVEUxNkMyd3NqYmo4c1dWRC1WQ0M4STg4TUpoQjhMWDBFcVh3anpoTGNoMXNsQlY5S2ZGUHJxT1pMdDlmNWRnVXdCazByN1dRQ2o1cFZNUmNjZE40M1FKQ01JUHVreldWcTU4c2JSS2ZGeTFDUjR2b3JLSF9jcGJlZXNYWGtZcnVHNjdIcU5HMjFnMGZodUh6b2JJMkRscS0?oc=5",
-   "s": "Shanghai Metals Market",
-   "d": "2026-12-29",
-   "l": "en",
-   "c": "zinc",
-   "tg": [
-    "china"
-   ],
-   "n": {
-    "ar": "الصين أكبر مستهلك ومنتج للزنك، وسياساتها وصادراتها تحرك السوق العالمي.",
-    "en": "China is the largest zinc consumer and producer; its policy and exports move the global market."
-   }
-  },
-  {
-   "t": "Aluminium price hits 18-month low as squeeze eases",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGTWNPS3VFenFaUHpoZEJGRTlOQXozcHhBNnFubjQwQVFLRkVwNlNqTnVvVUVRTjEtd0tQeVExLVZaNlVwaU5tR3Q2NUJhTHJZM01GcUFfUDRpSm9ncHhHbTBWUGRucGt5NHNWUzNmb3hVU1pOTlAxbk12azE2Zw?oc=5",
-   "s": "Mining.com.au",
-   "d": "2026-12-29",
-   "l": "en",
-   "c": "metals",
-   "tg": [],
-   "n": {
-    "ar": "معدن أساسي في LME يتأثر بنفس عوامل الطاقة والدولار والصين، وقد ينعكس على معنويات سوق الزنك.",
-    "en": "An LME base metal driven by the same energy, dollar and China factors; it can colour zinc sentiment."
-   }
-  },
-  {
-   "t": "Copper falls as US dollar stays high after Cuba strikes",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0pQRjI2SkN3eW94aGFkeE96RXZOTXdoZnFVSGswdVNCN0tmYjh1cmdWYWFQU3BzNHkxXzlUVWp3d19zOWVnY1ZCYXVWRHprWWNJUDl2c1V3YWk3aGplYjRzbS1KZktwcXVIa3BrMlhKLXE3OE5CWHhGRWpDMjJpQU84czU?oc=5",
-   "s": "Mining.com.au",
-   "d": "2026-12-29",
-   "l": "en",
-   "c": "metals",
-   "tg": [],
-   "n": {
-    "ar": "النحاس مؤشر للطلب الصناعي والصين، ويتحرك غالباً مع الزنك ضمن المعادن الأساسية في LME.",
-    "en": "Copper is a gauge of industrial and Chinese demand and often moves with zinc among LME base metals."
-   }
-  },
-  {
    "t": "ACG Metals to sell zinc from new Turkey mine to Mercuria",
    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFhfbUZxMm5DMmRJeWZrM1NEQ1dIRHFrOENvbzQ5SHJXSVhGREpkZ1VrZTlQcnlKcGNENkR1Q0tiRm94UHowREhaNVI1QTloRWlfdmFvZE9BWHNocEZ5MWwtVGMxbFlySlhLZ28xbm5DOGZnQ3Jtcnk0YmtPSXNIaFlyRHEtdEFOdk1Tbg?oc=5",
    "s": "Mining.com",
@@ -337,16 +469,16 @@
    }
   },
   {
-   "t": "Gold, silver, copper, aluminium, precious metals hit multi-year lows. What’s in store for 2027?",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOd1cxRVoxN2RvMjlYSm5hQ3hhOWxmVm1DUFpjZjkxOHhSS2RsZGkxTEJ6V2hOWlVIczBHejN6eVU5Vk90dkJySHpaakxLY1g1TngxYk50VTlQNWdIOVJFbFB2aktZYUEwN0FHZ3lKZ1p0VWs4aUV2VDd6Q0RWNWNoRUdLbHRoRTk3Y2VSNmcySGlrMzZ5aUtubG0tVDJya2Z3c05nR2wwNUtHOW44eGlva0g1ZE9rNkJYUUg1NDVfU2k2RVJkUmFQY2ZQMFZoMTQzZDhPWERsQ1FneFN1TS04bzVtanBDeFoxZF9UM0laZ3VNUWVmOVVMQk55VdIBgAJBVV95cUxNSXBQU3RGSUpacmZ4bXRySDI4dnUySjU0dnRUdUdwRVM0OVFSQVdNS3UwaEI0LW1ITWl2SkNoRi1fbURtMDJNdW1vNG5UR1Rmc1dhUjZrN1QtQkxsUEV1Y1ZnZm9pUXN6VXo3bUJXSFgzNEstbThqd1AxR01XdmxOWWd2NjNRd29hbkkwQmFaWVNYemtOMzNvRTJad1B0WTNHQXBqXzlaWG1meVNiR0ZNSGZveUU5cTVQUENlOU5PR1ZjS3FMbHRWQ3ZUTE16M0prOGFvOWxwb05saWN2QTY5T18teUFBdHY2MDJKWWpLZm9pcm5aYjlNNnlSZVFzR0tV?oc=5",
-   "s": "The Economic Times",
+   "t": "Could Zinc Batteries Cut Energy Storage Cooling Costs?",
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WY1VKWWtXUU8teFNmNC1UanNXWHU0ckI1NXVJVExacDBuVWx2THNxaGYwdEstRU9lcnlsWEY4RDQ2Y3JRX1VSSFRoX2QzM1pFcWxMWDg5MmdGcGNtZFlKYzNYYw?oc=5",
+   "s": "Securities.io",
    "d": "2026-12-29",
    "l": "en",
-   "c": "metals",
+   "c": "zinc",
    "tg": [],
    "n": {
-    "ar": "النحاس مؤشر للطلب الصناعي والصين، ويتحرك غالباً مع الزنك ضمن المعادن الأساسية في LME.",
-    "en": "Copper is a gauge of industrial and Chinese demand and often moves with zinc among LME base metals."
+    "ar": "خبر مباشر عن سوق الزنك.",
+    "en": "A direct zinc market item."
    }
   },
   {
@@ -363,48 +495,9 @@
    }
   },
   {
-   "t": "Aluminium falls as historic squeeze eases after LME interventions",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9odTN3MHBsZ01sNVRXMmFzTVdvV0l4WERjVElmaVY5emxKeFRHdkpEb29yYW9JOFgyUGlGbTVMUjJCUWlDWnJzQUpFQ05sX1o4?oc=5",
-   "s": "The Edge Malaysia",
-   "d": "2026-12-29",
-   "l": "en",
-   "c": "metals",
-   "tg": [],
-   "n": {
-    "ar": "معدن أساسي في LME يتأثر بنفس عوامل الطاقة والدولار والصين، وقد ينعكس على معنويات سوق الزنك.",
-    "en": "An LME base metal driven by the same energy, dollar and China factors; it can colour zinc sentiment."
-   }
-  },
-  {
-   "t": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5",
-   "s": "EnergyNow.com",
-   "d": "2026-12-29",
-   "l": "en",
-   "c": "shipping",
-   "tg": [],
-   "n": {
-    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
-    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
-   }
-  },
-  {
    "t": "How shipping lines turned global disruption into pricing power",
    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVFA0SmZneDNEVGI2VTNvcERreFFoQ0RwWEdtZ2MwbWtXWTVXamE5emc4YUtCTDBBOGpYRGtSYlVvdHdQVFdZblBtYW14Zy03Vm9tY21KaTdBN3ZxQlExQ01XSmRVNkJvN3d6bzEtTGJ2RVBJa3VNdll2aTF2TnlGMV94NXZ6WmJ6bzlRWUFwaTY?oc=5",
    "s": "The Loadstar",
-   "d": "2026-12-29",
-   "l": "en",
-   "c": "shipping",
-   "tg": [],
-   "n": {
-    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
-    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
-   }
-  },
-  {
-   "t": "INSIGHT: Why is the Bab el-Mandeb Strait so Important?",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYU5uY0N0N1Z3XzlndVJXcXFraFhRY3pieFJFX0I5NlJqMnQxdDRETzN5ZkVQb18yamxhU1E3N0pHalVOMG50dWJpNGFtMnMzUkk3ZkNLMmczMGppSDZGcEZxUGlnWXFMTUJ0Zy1kR0RvM1Z3Wks1aUZKY2hzaGtrZw?oc=5",
-   "s": "EnergyNow.com",
    "d": "2026-12-29",
    "l": "en",
    "c": "shipping",
@@ -441,34 +534,6 @@
    }
   },
   {
-   "t": "Dashan Resources looks forward to seeing you at SMM LZE 2027 (22nd) Lead & Zinc Conference and Industry Expo",
-   "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWE9qd3kyei1OdHJUNXd2MkJGTnBjWFhhMVVaLTRWTWx6cHhyVU91UmlkUzN4X2pFUEJxZnVERnFEekFHSUQ3WEpYX3NKQWl4bUdmM1JLdnQySGhSQUtjTnVlOTBiTTN4V3Y1OWFIbjRhZTZHckVQUk5oUmc0OHJEVnVIdUUzTHZJSFJCV2RZZzBhSXJoZ3FEWWJWUE1ueXlNclRCM1hiNFlLSS13d0RpWWttNDlhemJOMGh2NFNhSkwxemRBMHJLNkdIeEx2eVFvR2VUWUJYTHhjYnlaV25PWm9ZcU5nQ2FJN1JNdm1CVkZZcDl0MTY0SEtVLWstSDdHWmxMdTBWYUphNE0?oc=5",
-   "s": "Shanghai Metals Market",
-   "d": "2026-12-28",
-   "l": "en",
-   "c": "zinc",
-   "tg": [
-    "china"
-   ],
-   "n": {
-    "ar": "الصين أكبر مستهلك ومنتج للزنك، وسياساتها وصادراتها تحرك السوق العالمي.",
-    "en": "China is the largest zinc consumer and producer; its policy and exports move the global market."
-   }
-  },
-  {
-   "t": "Hindustan Zinc Q2FY27 Results: Net profit up 142% to ₹6,412 crore",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObF9OZGh1emluajlMMjh4X3pseE1pMXpSUC1ZcElYZGlFSFBMVE04VDY4SUE2MDltNTBIYm9LdVpwQkVBZGpjTXpSRTlzb2UtdE1oN1EzaUduZ3liLWhzXy1mald0WUtWZnl1aEVtak55MlZvelZEeTBsZVJGYjkyUGZnYWxudjBCbGtfZnJmcTlJa3dLMVBQV09icDBER19MMW1rZ3dXNU9RampOYmhoS2E2ODhUemk5YnpoYTdmOHg?oc=5",
-   "s": "scanx.trade",
-   "d": "2026-12-28",
-   "l": "en",
-   "c": "zinc",
-   "tg": [],
-   "n": {
-    "ar": "خبر مباشر عن سوق الزنك.",
-    "en": "A direct zinc market item."
-   }
-  },
-  {
    "t": "Zinc Prices Entered a Phase of Range-Bound Fluctuation at High Levels Last Week",
    "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4QkNXSWNodEl0VC1CVkh2RmZPYkNEb2E0S1c0V0hiX3JTTEZWOXBCcHhQeXB1aWpRWjhldXZ0S1lSOXFMN1J1Y3hqQjFZLUlsMEF2aGIzWW9HR3cxNXc?oc=5",
    "s": "Sunsirs",
@@ -479,19 +544,6 @@
    "n": {
     "ar": "حركة السعر والتوقعات إشارة مباشرة للتسعير والتحوط.",
     "en": "Price action and forecasts are a direct input for pricing and hedging."
-   }
-  },
-  {
-   "t": "Yemen’s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTndjOUVDRXhsYzBPTVNhTmQtWXJEQ3AtUFRhUDkyUXlXUHFFZWpMdVFLTE9BbFlHclhEWXdVbzRDeWZVOTM3Z2pLQlliTl85UzlTU3FjUUstREQ1SlhNYXNVcjBSTzI1Y2EwNjFheF85eVJhY2ZTWDlSeW8tRlRxM1p5T0dGNkJ0Slc0WmNEM3lSMDNnN1BRUG0tbkxxcThhcXh6dldPeHFPaHpEQzZFNnMzTVowbmp6a1E?oc=5",
-   "s": "The Defense Post",
-   "d": "2026-12-28",
-   "l": "en",
-   "c": "shipping",
-   "tg": [],
-   "n": {
-    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
-    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
    }
   },
   {
@@ -547,6 +599,19 @@
    }
   },
   {
+   "t": "Suez Canal Authority Raises Ship Surcharges From March 15: 5 outlets compared",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcnJFLW1UeTR1S281RVBCcjdJdk9wYndjYnR4YlZSTk92Q3UzaEFIQVA2eUFfbjJXekM0ZmVOdzh1TzV6SEI1THZDaTZMZWR2YVN3V2xuRWhOY19DM21lZ3NvejZaT09aWjIyN1pudk80Q1IyTkhxaHR2X2NDQW5LUGFEU3NFQkVrUWR4VE53OC01UmhieVBkb05SUF9yaUx6NzRkUDZZSjhydHBuOFRFUVE1Z2hrdW1jeFBoajZPUXVnUWMwa1lGcWdlWQ?oc=5",
+   "s": "NewsCord",
+   "d": "2026-12-26",
+   "l": "en",
+   "c": "shipping",
+   "tg": [],
+   "n": {
+    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
+    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
+   }
+  },
+  {
    "t": "اسعار النفط سترتفع والسبب قناة السويس... اليكم التدابير الجديدة!",
    "u": "https://news.google.com/rss/articles/CBMihARBVV95cUxQcWhNTDg1cW82ZEFxWm5sZ0syeGlDVkx2MFEtSEdQMmVYeC1MU2M5Wll6LUM5WWlDUFd4c3hUemNSSXZ0eF9xREZ1aW9uQWEzSlFCODBrSG1oWHg4NDl4bFdTNHlzN25zQVpKdnUycmtRVm5yRWFyZEVnVWNJLWg0Yk9mbTVwVnpGcERRTm55RlJ1SzJwV3loUV9xTlBKYkNMUEE2WFhLNmJfU0RhUmNRbGpBWFJES3owNHlmV2V3Mk83Wnp6QmhxMEo4d2lKbnhFeml6SWZ5QlNtZGxqTWwwWEtZR2ZGbVhHeEhnYWp0dUhQcVVQRmMxRjMtYVlDTjM0cnRfa29ETWhYcjE3NmNYamdCNGs5V0tWREtTZGx5TUlTT0VVc2x5OGcyZ0IydVRoX21XUGVvMEJxSEtBTGstRjdIdUZZYlVTalU0Q2w2eC1SZjRMWnpPdGYyRnNPYUxRbUtYejN3TkRLdW9ZUEdFMFBrOFNNRTJ6Zm1ud1FGUjlrdkstcFZONlhWTjZGX1Z1TF9XeWpPVzBVV2VGME9qV3ZiZ29GMGFQWEU5UG9hQ3lkTGhfVVJzYlJmZU1lYkxObU8zRzVZdmIxd21Ydm5iQmhMWnlOSlY1RUtKSFNDUHcwb1NyMWZkbnNPTElfSG94d3JiSWVRdm9GVXdsbnNnM1JqNXA?oc=5",
    "s": "https://www.akhbaralyawm.com/",
@@ -560,16 +625,18 @@
    }
   },
   {
-   "t": "قناة السويس ترفع رسوم 12 فئة من السفن لمواكبة تعافي الشحن العالمي",
-   "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE13dllWMnRNLVdFM1UzdDA5OXJad0lsazlHV2czQV9aNTZfbk50b25rSzd5eDRDYmJJaWdF?oc=5",
-   "s": "Howl.link",
-   "d": "2026-12-26",
-   "l": "ar",
-   "c": "shipping",
-   "tg": [],
+   "t": "Dollar falls, metals broadly rise; LME tin and SHFE silver lead the gains, LME zinc and SHFE tin follow, ferrous metals in the doldrums [Overnight market]",
+   "u": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNcGdlNUM5bHpyTXlQMEhGenRkQTFsODF2OG9QQk5xbDA4UW96X2g0VXAyR1R3dFVlNGxEVU5EQnpJVUNsSXptQkd4RGZFS3pRZWVpcDhwT3JrS0wzWmJkbm9LTzQ4VFZmWU9pUVlLRlQ3cWk5TThSb1cxV1lzcld1VWoxMXNraE9idklSb3F4SXVOYmZQWEw1MHhmT25jX2xRanh0eXBXSEFWWWNSYU9QLURYYVBSLU9icFBDZGpIdEV0X3NPaWxSYmFSZnN3dmdSbDBUWThKVnZja0JwVHFnbkVQbnNhRG4yV2RWR2o4MEdoVy1PbXRsdTdEcjFwSF9rb2R3cFAxUmZkX0VpZU1MWTJ5OHJ0aWcwTEhWV3NSOEFSbXhaSlh3Mm01d0FzZVFKN0NETXFUZkxJeG9OZFBMSEg0N0I4QQ?oc=5",
+   "s": "Shanghai Metals Market",
+   "d": "2026-12-25",
+   "l": "en",
+   "c": "zinc",
+   "tg": [
+    "china"
+   ],
    "n": {
-    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
-    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
+    "ar": "الصين أكبر مستهلك ومنتج للزنك، وسياساتها وصادراتها تحرك السوق العالمي.",
+    "en": "China is the largest zinc consumer and producer; its policy and exports move the global market."
    }
   },
   {
@@ -591,32 +658,6 @@
    "s": "Sada Elbalad English",
    "d": "2026-12-25",
    "l": "en",
-   "c": "shipping",
-   "tg": [],
-   "n": {
-    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
-    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
-   }
-  },
-  {
-   "t": "بورصة المعادن الصناعية..الزنك والبلاديوم يتصدران المكاسب والألومنيوم يتراجع 1.44%",
-   "u": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB1cWMwWm5oRXdjZDZxVjRveDF6RzFwV0o3XzVTQmZMaTdRcGlXd1RTY0RBNmdKNHVlQmhqeW11ZWc5d3Fn?oc=5",
-   "s": "جريدة الدستور",
-   "d": "2026-12-25",
-   "l": "ar",
-   "c": "zinc",
-   "tg": [],
-   "n": {
-    "ar": "خبر مباشر عن سوق الزنك.",
-    "en": "A direct zinc market item."
-   }
-  },
-  {
-   "t": "رويترز: الحوثيون يهددون شركات الشحن باستهداف السفن المتعاملة مع الموانئ السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zSE1nc0M1eDh3QmNNSy1oREJnN1Y4enh0emJscC1UN3JWeTRTQndScndmbDB1bzBBbWJ4dzJuNU55cGNlRXpEWURTZjdTWlU?oc=5",
-   "s": "الساحل الغربي",
-   "d": "2026-12-25",
-   "l": "ar",
    "c": "shipping",
    "tg": [],
    "n": {
@@ -664,68 +705,18 @@
    }
   },
   {
-   "t": "Egypt Hikes Stainless Steel Scrap Export Duty as Thailand Exempts Material",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNEtPWWhTMVkyVUVUVUJFSGtxdkt4eWpEZGpmMlVoMElsdzBVVHNjMTAyWnNyT1ZHc283RzQ3REZpSTFwRVgzdnRXZHhoNXNqX3dyTzItWEdFeEhGSGpIREZyelpWU2VSbGNwUVB3SDZtamJvSHJSR1hreG5nRHJYSDBpQnpUOGN1eTUyLXdsbHhLVGRzOUlfNS1RT0JYZWZkNnl2cGVGVnNOU25xR3M4aEU3RE1FZjQ?oc=5",
-   "s": "ChemAnalyst",
+   "t": "Insights into Future Price Trends: Structural Interpretation of 2027 Zinc Ingot Long-Term Contract Prices [SMM Analysis]",
+   "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOakhYN1EybDVWNmVkLXNhQmlaV3FlU3JkT0N5M2tyWDZfX05NX0s5Q2ppVW9Kb0dEQmVhSGN1VWpXT0NyeGw4b0JmNlhJZG14RS1Ud2xIY29IVmVoOGt1MU5SaEE3SEY2Tko0dHdhZ1ZaWml2b0h6UzM2azFKN3ZHZkRUeE52N2ZVeTl5dEQyY1RCaG1GUXI3Y1BXNUNWRWlXbldlNWEtU3lDU3dfTnpjcUtld3liUk9fM1A4eHlwX2JaSXI4TUxzUFZaYVBvRS1IUjFmRi1QMFhJeG0wSHcwQ2Y4TTlRXzVwUS1BNDNlLXZRaXVIZFZfLWVmdXdYREZLV3dDT2JkMHhVZXV0c3lBMmQtVEdQS3F2elRnNQ?oc=5",
+   "s": "Shanghai Metals Market",
    "d": "2026-12-24",
-   "l": "en",
-   "c": "egypt",
-   "tg": [],
-   "n": {
-    "ar": "خبر مصري: يؤثر على تكلفة الاستيراد أو التصدير (جمارك، عملة، قيود).",
-    "en": "Egypt item: affects import or export cost (customs, currency, restrictions)."
-   }
-  },
-  {
-   "t": "Strait of Hormuz ship transits:",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41TUZZTkpYYXhsckZLS0hRS3Z4dC03Zk5US0JxN3J2UXdGX3hoOWNNNTBEQjlSWF9jUThURTdjYXNUakZGNkF2R3R4NHZGeHJacFpZVmlnMTRiYkstT1V1QnlmcFhBSHd2ZkdTZHFGb1IwWl9C?oc=5",
-   "s": "globaloilshock.com",
-   "d": "2026-12-24",
-   "l": "en",
-   "c": "shipping",
-   "tg": [],
-   "n": {
-    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
-    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
-   }
-  },
-  {
-   "t": "Beyond Hormuz The Chokepoints Still Holding Global Energy Hostage",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV3JlNzZLTkt5cjRkSVV1VFZHYnZJRmxENGxLZE8wbk81RlZkZFFDN1kyZGIyZFQ3WjBDRFFjOEZmc0FTSkFmbWN6b1lHRUhOTWlxVXFENDNlaVZaUU1sa09jTF9vTGl1S1RGZWUxYXhUMjU1dHBfNk9jSk13d1ZfZGRYWHM3Z2NjMlJFbWlBYnE2Qnp0RXdfSDZvbzZqOEp2MzA3ak11VXlQZFNfVmdSMDFTWdIBuAFBVV95cUxQd0ZiS1ZscnlwX1FOSW9DNER6emxMLU80MG91aTJyV0xZN3BHak5ON000eG9ad2JCWS16SzVVNXNuU0ppMjY4TG9BbUk4cWR6R0ZwQnJfVHpNdUxxWVdHckxjNHdpQnVQZDExOC15MmZKUEFHRFB0cGw2S0cwNTY2eVRkX3A1WWQwVDh0RmwxRFhYWGJFd2ppejQ0c1dMdGluX09XTDByRGZOelliZjhPUHl2cm55OWY1?oc=5",
-   "s": "Crude Oil Prices Today | OilPrice.com",
-   "d": "2026-12-24",
-   "l": "en",
-   "c": "shipping",
-   "tg": [],
-   "n": {
-    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
-    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
-   }
-  },
-  {
-   "t": "Geopolitical uncertainty and the resilience of container shipping stocks",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSXBRaTI4Y3ZWYjJpNzI5Tl93Wi1HNVlwblNHN2dxejgyLUlvXzg2dFZKdVRxcEJpQ2syT1lMX242Nlo0eGN5Rm5vT0tPUlgzSkxYaTJYLXl4VmtfUS1CQS1fTnNnT0RTTGh3aWQ4Um90bkhHcmFJc1lSMktfNk9CazNVclA1cE1EalpSWEFMUEVNTGhkdlpLLTdNbThQYlZXenc?oc=5",
-   "s": "Container News",
-   "d": "2026-12-24",
-   "l": "en",
-   "c": "shipping",
-   "tg": [],
-   "n": {
-    "ar": "الملاحة والشحن تغيّر تكلفة وصول الزنك إلى مصر (CIF) ومواعيد التسليم.",
-    "en": "Shipping and navigation change the CIF cost and delivery timing of zinc into Egypt."
-   }
-  },
-  {
-   "t": "Zinc and Lead Smelters Navigate Energy Costs, Concentrate Supply and Recycling",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXNHYWZzc29WU1NCX3d2ZG55eTY4Yk9Cbi1DV1Z1MU5Od1gwUjZCTElmWlR6QTVINC01MVl6cXNZR0VfV2k2UDM0T2FGeTNtcVBOeGE2dXc1NFA4cjJ6ZGxIYS1VTk1raWVwQW1NenNubEthSWpReWRsY0dxb1BYblJQSWZDN2VpTnNwUkptNklpUXlzNkxienFjaTlIUjhnQ3pHeVczRHhheHR6TVg5U1Zseks?oc=5",
-   "s": "kalkine.ca",
-   "d": "2026-12-23",
    "l": "en",
    "c": "zinc",
-   "tg": [],
+   "tg": [
+    "china"
+   ],
    "n": {
-    "ar": "المصاهر ورسوم المعالجة تعكس شح المركزات وتؤثر على المعروض من الزنك المكرر.",
-    "en": "Smelters and treatment charges reflect concentrate tightness and refined zinc supply."
+    "ar": "الصين أكبر مستهلك ومنتج للزنك، وسياساتها وصادراتها تحرك السوق العالمي.",
+    "en": "China is the largest zinc consumer and producer; its policy and exports move the global market."
    }
   },
   {
@@ -770,19 +761,6 @@
    }
   },
   {
-   "t": "بإستثناء الزنك ..تراجع جماعي لكل المعادن الصناعية بالبورصة العالمية اليوم",
-   "u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1UN3ZSZlN1VFU1LWQ3dklqWDI3LWRKN1N6Z2JlU3drN3hiT2Y0amR2ZnFoNGx3QjVQM003ak56TC04cHpx?oc=5",
-   "s": "جريدة الدستور",
-   "d": "2026-12-22",
-   "l": "ar",
-   "c": "zinc",
-   "tg": [],
-   "n": {
-    "ar": "خبر مباشر عن سوق الزنك.",
-    "en": "A direct zinc market item."
-   }
-  },
-  {
    "t": "Smelter Losses Deepen, November Zinc Concentrate Imports Fall Short of Expectations",
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPclQ0bmcteUw2SnQ5a0JLSWU2Sm16cTdxcnU2bmRtd1JMZldTOGZReHRFMFBXM0NNT1AtMmxLbHlWLXZ6Rm8wRlpHZlpNenk3bnQ2bGNkVWxFMTJKcFRXcUxrdGFLV1laMDFia0tINktVbnBrSUg0MzJmNVZxeXBLS0o5ZnZNS2J3elJpUldiWUUteHNOdmFDQTVsV2h4S2pvVk44OHpSbVEzUUhUaDJ1YzFZSVk0Q1hIbE9TR0FwQjhjbE1rU0RQeTdTeVFEcnRoMGdoeHBndzlFRWxEcVpjWElsSXZjdWtxTHRPR2xR?oc=5",
    "s": "Shanghai Metals Market",
@@ -796,10 +774,25 @@
    }
   },
   {
-   "t": "Korea Zinc Secures Peruvian Zinc Concentrate for 10 Years ... Choi Yun-beom’s 14-Year Connection Bears Fruit",
-   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91UnQtWGtjejVfOThNT1FPVDM1MW9CNURHYVNYX1VMS3lkaUlyakRTTVFqeWtQbDRncC1kTHBXYXdWdlZGOWJ0WGFpamswZGRzZlV3?oc=5",
-   "s": "매일경제",
-   "d": "2026-12-20",
+   "t": "China donates 48 zinc houses to Mankumpi in Kavango West",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX200T2xnN0VZaHJqMHRoSlQxLW5DTEkwVjQ0U28tbVl6QlNPMC1UOG56S1d0bUZjaG9xajRBVl9RNmgzeUhHamxzbDA5cFBVZjNyVy12WHlJSnc1aGY4bG1QV1hqTUdfOWtSYVVTaXRxWHJyYW0zQ1MxNnA2YS1NR05lYUZrVDlWRFpJLU13?oc=5",
+   "s": "The Namibian",
+   "d": "2026-12-19",
+   "l": "en",
+   "c": "zinc",
+   "tg": [
+    "china"
+   ],
+   "n": {
+    "ar": "الصين أكبر مستهلك ومنتج للزنك، وسياساتها وصادراتها تحرك السوق العالمي.",
+    "en": "China is the largest zinc consumer and producer; its policy and exports move the global market."
+   }
+  },
+  {
+   "t": "Korea Zinc signs 10-year zinc concentrate deal with Peruvian miner",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93WEJkVGFIVTNlODVhQnl1NUZQblM4cjVqMFJDM2RNcEtkdlFpU0tsZTBpQ09Xbi0wel96SkNiMUFXYVg1eE1NTjBCMEI5QVFzaTVtY1ZaZw?oc=5",
+   "s": "The Korea Herald",
+   "d": "2026-12-18",
    "l": "en",
    "c": "zinc",
    "tg": [],
